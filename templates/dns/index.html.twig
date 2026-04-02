@@ -1,0 +1,56 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}DNSSEC Checker{% endblock %}
+
+{% block body %}
+    <div class="container mt-5">
+        {% for message in app.flashes('danger') %}
+            <div class="alert alert-danger" role="alert">
+                {{ message }}
+            </div>
+        {% endfor %}
+
+        <h1 class="mb-3">Domain Migration Checker</h1>
+        <p class="text-muted">Checks domain registration and DNSSEC status for migration compatibility.</p>
+
+        <form method="get" class="row g-3">
+            <div class="col-md-6">
+                <label for="domain" class="form-label">Domain</label>
+                <input
+                    type="text"
+                    class="form-control"
+                    id="domain"
+                    name="domain"
+                    value="{{ domain }}"
+                    placeholder="example.com"
+                    required
+                >
+            </div>
+
+            <div class="col-md-2 d-flex align-items-end">
+                <button type="submit" class="btn btn-primary w-100">Check</button>
+            </div>
+        </form>
+
+        {% if domain %}
+            <hr class="mt-4">
+
+            {% if result is null %}
+                <div class="alert alert-warning" role="alert">
+                    <strong>Check failed or no domain provided.</strong>
+                    Please enter a valid domain name (e.g., example.com).
+                </div>
+            {% elseif result %}
+                <div class="alert alert-danger" role="alert">
+                    <strong>❌ DNSSEC is ENABLED</strong><br>
+                    <span class="fs-5">Migration is <strong>NOT ALLOWED</strong> — Disable DNSSEC first.</span>
+                </div>
+            {% else %}
+                <div class="alert alert-success" role="alert">
+                    <strong>✅ DNSSEC is DISABLED</strong><br>
+                    <span class="fs-5">Migration is <strong>ALLOWED</strong> — You can proceed.</span>
+                </div>
+            {% endif %}
+        {% endif %}
+    </div>
+{% endblock %}

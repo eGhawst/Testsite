@@ -8,6 +8,7 @@ use NetDNS2\RR\DNSKEY;
 use NetDNS2\RR\NS;
 use NetDNS2\RR\A;
 use NetDNS2\RR\AAAA;
+use NetDNS2\RR\DS;
 
 class DnssecChecker
 {
@@ -22,31 +23,63 @@ class DnssecChecker
 
     public function isDnssecEnabled(string $domain): ?bool
     {
+        $details = $this->getDnssecDetails($domain);
+        return $details['enabled'] ?? null;
+    }
+
+    public function getDnssecDetails(string $domain): array
+    {
         $domain = trim($domain);
 
         if ($domain === '' || !$this->isValidDomain($domain)) {
-            return null;
+            return ['enabled' => null, 'error' => 'Invalid domain', 'ds_records' => [], 'dnskey_records' => []];
         }
 
         try {
             $nsServers = $this->getAuthoritativeNameservers($domain);
             if (empty($nsServers)) {
-                return false;
+                return ['enabled' => false, 'error' => 'No authoritative NS', 'ds_records' => [], 'dnskey_records' => []];
             }
 
-            $dsRecords = $this->queryDsRecords($domain);
-            if (empty($dsRecords)) {
-                return false;
+            $dsRecordsRaw = $this->queryDsRecords($domain);
+            if (empty($dsRecordsRaw)) {
+                return ['enabled' => false, 'error' => 'No DS records', 'ds_records' => [], 'dnskey_records' => []];
             }
 
-            $dnskeyRecords = $this->queryDnskeyRecords($domain, $nsServers[0]);
-            if (empty($dnskeyRecords)) {
-                return false;
+            $dnskeyRecordsRaw = $this->queryDnskeyRecords($domain, $nsServers[0]);
+            if (empty($dnskeyRecordsRaw)) {
+                return ['enabled' => false, 'error' => 'No DNSKEY records', 'ds_records' => [], 'dnskey_records' => []];
             }
 
-            return $this->verifyDsMatchesDnskey($domain, $dsRecords, $dnskeyRecords);
+            $enabled = $this->verifyDsMatchesDnskey($domain, $dsRecordsRaw, $dnskeyRecordsRaw);
+
+            // Format records
+            $dsRecords = [];
+            foreach ($dsRecordsRaw as $ds) {
+                $dsRecords[$ds->keytag] = [
+                    'digest' => $ds->digest,
+                    'digest_type' => $ds->digesttype->value,
+                    'algorithm' => $ds->algorithm->value,
+                ];
+            }
+
+            $dnskeyRecords = [];
+            foreach ($dnskeyRecordsRaw as $dnskey) {
+                $dnskeyRecords[$dnskey->keytag] = [
+                    'algorithm' => $dnskey->algorithm->value,
+                    'flags' => $dnskey->flags->value,
+                    'public_key' => $dnskey->key,
+                ];
+            }
+
+            return [
+                'enabled' => $enabled,
+                'ds_records' => $dsRecords,
+                'dnskey_records' => $dnskeyRecords,
+                'error' => null,
+            ];
         } catch (\Exception $e) {
-            return null;
+            return ['enabled' => null, 'error' => $e->getMessage(), 'ds_records' => [], 'dnskey_records' => []];
         }
     }
 
@@ -157,7 +190,7 @@ class DnssecChecker
 
                 $dsRecords = [];
                 foreach (array_merge($response->answer, $response->authority) as $record) {
-                    if ($record instanceof \NetDNS2\RR\DS) {
+                    if ($record instanceof DS) {
                         $dsRecords[] = $record;
                     }
                 }
@@ -201,3 +234,4 @@ class DnssecChecker
         return false;
     }
 }
+

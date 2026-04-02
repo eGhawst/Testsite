@@ -63,11 +63,11 @@ class DNSSecController extends AbstractController
             ]);
         }
 
-        $dnssecCheckResult = $this->dnssecChecker->isDnssecEnabled($requestedDomain);
+$details = $this->dnssecChecker->getDnssecDetails($requestedDomain);
 
         return $this->render('dns/index.html.twig', [
             self::DOMAIN_QUERY_PARAMETER => $requestedDomain,
-            'result' => $dnssecCheckResult,
+            'details' => $details,
         ]);
     }
 }

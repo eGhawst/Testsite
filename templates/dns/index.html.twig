@@ -35,21 +35,69 @@
         {% if domain %}
             <hr class="mt-4">
 
-            {% if result is null %}
+            {% if details is null or details.error %}
                 <div class="alert alert-warning" role="alert">
-                    <strong>Check failed or no domain provided.</strong>
-                    Please enter a valid domain name (e.g., example.com).
-                </div>
-            {% elseif result %}
-                <div class="alert alert-danger" role="alert">
-                    <strong>❌ DNSSEC is ENABLED</strong><br>
-                    <span class="fs-5">Migration is <strong>NOT ALLOWED</strong> — Disable DNSSEC first.</span>
+                    <strong>Check failed:</strong> {{ details.error|default('No details') }}
                 </div>
             {% else %}
-                <div class="alert alert-success" role="alert">
-                    <strong>✅ DNSSEC is DISABLED</strong><br>
-                    <span class="fs-5">Migration is <strong>ALLOWED</strong> — You can proceed.</span>
-                </div>
+                {% set enabled = details.enabled %}
+                {% if enabled %}
+                    <div class="alert alert-danger" role="alert">
+                        <strong>❌ DNSSEC is ENABLED</strong><br>
+                        <span class="fs-5">Migration is <strong>NOT ALLOWED</strong></span>
+                    </div>
+                {% else %}
+                    <div class="alert alert-success" role="alert">
+                        <strong>✅ DNSSEC is DISABLED</strong><br>
+                        <span class="fs-5">Migration is <strong>ALLOWED</strong></span>
+                    </div>
+                {% endif %}
+
+                {# DS Records #}
+                {% if details.ds_records %}
+                    <h5 class="mt-4">DS Records (Parent Delegation)</h5>
+                    <table class="table table-sm">
+                        <thead>
+                            <tr><th>Key Tag</th><th>Alg</th><th>Digest Type</th><th>Digest</th></tr>
+                        </thead>
+                        <tbody>
+                            {% for keyTag, ds in details.ds_records %}
+                                <tr>
+                                    <td>{{ keyTag }}</td>
+                                    <td>{{ ds.algorithm }}</td>
+                                    <td>{{ ds.digest_type }}</td>
+                                    <td class="font-monospace small">{{ ds.digest }}</td>
+                                </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                {% endif %}
+
+                {# DNSKEY Records #}
+                {% if details.dnskey_records %}
+                    <h5 class="mt-4">DNSKEY Records (Zone Keys)</h5>
+                    <table class="table table-sm">
+                        <thead>
+                            <tr><th>Key Tag</th><th>Alg</th><th>Flags</th><th>Public Key</th></tr>
+                        </thead>
+                        <tbody>
+                            {% for keyTag, dnskey in details.dnskey_records %}
+                                <tr>
+                                    <td>{{ keyTag }}</td>
+                                    <td>{{ dnskey.algorithm }}</td>
+                                    <td>{{ dnskey.flags }}</td>
+                                    <td class="font-monospace small">{{ dnskey.public_key|slice(0,50) }}...</td>
+                                </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                {% endif %}
+
+                {% if details.dnskey_records and details.ds_records %}
+                    <div class="alert alert-info">
+                        <strong>Match Status:</strong> {{ details.enabled ? 'VALID chain' : 'NO matching key (unsigned delegation?)' }}
+                    </div>
+                {% endif %}
             {% endif %}
         {% endif %}
     </div>

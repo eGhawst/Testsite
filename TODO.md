@@ -1,7 +1,12 @@
-# DNSSEC UI Details Task
+# DNSSEC Merge Plan
 
-- [x] Create getDnssecDetails in DnssecChecker
-- [x] Update DNSSecController to call & pass details
-- [x] Edit templates/dns/index.html.twig to display DS/DNSKEY tables
-- [ ] Clear cache & test
-- [ ] Git commit
+- [x] Create DomainCheckerService.php (merge DomainService + DomainRegistrationService)
+- [x] Update DNSSecController.php (constructor injection)
+- [x] Delete DomainService.php
+- [x] Delete DomainRegistrationService.php
+- [x] bin/console cache:clear --env=dev
+- [x] Test /dnssec-checker?domain=cloudflare.com (works!)
+
+- [ ] Test /dnssec-checker?domain=cloudflare.com
+
+

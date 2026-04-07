@@ -3,8 +3,7 @@
 namespace App\Controller;
 
 use App\Service\DnssecChecker;
-use App\Service\DomainService;
-use App\Service\DomainRegistrationService;
+use App\Service\DomainCheckerService;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
@@ -19,39 +18,35 @@ class DNSSecController extends AbstractController
     private const REGISTRATION_CHECK_FAILED_MESSAGE = 'Unable to verify domain registration. Please try again later.';
 
     public function __construct(
-        private DomainService $domainService,
-        private DomainRegistrationService $domainRegistrationService,
+        private DomainCheckerService $domainCheckerService,
         private DnssecChecker $dnssecChecker
     ) {}
 
     #[Route('/dnssec-checker', name: 'app_dnssec_checker')]
     public function checkDnssecStatus(Request $request): Response
     {
-        $requestedDomain = $this->domainService->normalizeDomain(
+$requestedDomain = $this->domainCheckerService->normalizeDomain(
             (string) $request->query->get(self::DOMAIN_QUERY_PARAMETER, '')
         );
 
-        if (!$this->domainService->isDomainProvided($requestedDomain)) {
+        if (!$this->domainCheckerService->isDomainProvided($requestedDomain)) {
             return $this->render('dns/index.html.twig', [
                 self::DOMAIN_QUERY_PARAMETER => $requestedDomain,
-                'result' => null,
             ]);
         }
 
-        if (!$this->domainService->isValidDomainFormat($requestedDomain)) {
+        if (!$this->domainCheckerService->isValidDomainFormat($requestedDomain)) {
             $this->addFlash(self::ERROR_FLASH_TYPE, self::INVALID_DOMAIN_FORMAT_MESSAGE);
             return $this->render('dns/index.html.twig', [
                 self::DOMAIN_QUERY_PARAMETER => $requestedDomain,
-                'result' => null,
             ]);
         }
 
-        $registrationStatus = $this->domainRegistrationService->isDomainRegisteredWithWhois($requestedDomain);
+        $registrationStatus = $this->domainCheckerService->isDomainRegisteredWithWhois($requestedDomain);
         if ($registrationStatus === false) {
             $this->addFlash(self::ERROR_FLASH_TYPE, self::DOMAIN_NOT_REGISTERED_MESSAGE);
             return $this->render('dns/index.html.twig', [
                 self::DOMAIN_QUERY_PARAMETER => $requestedDomain,
-                'result' => null,
             ]);
         }
 
@@ -59,11 +54,10 @@ class DNSSecController extends AbstractController
             $this->addFlash(self::ERROR_FLASH_TYPE, self::REGISTRATION_CHECK_FAILED_MESSAGE);
             return $this->render('dns/index.html.twig', [
                 self::DOMAIN_QUERY_PARAMETER => $requestedDomain,
-                'result' => null,
             ]);
         }
 
-$details = $this->dnssecChecker->getDnssecDetails($requestedDomain);
+        $details = $this->dnssecChecker->getDnssecDetails($requestedDomain);
 
         return $this->render('dns/index.html.twig', [
             self::DOMAIN_QUERY_PARAMETER => $requestedDomain,
@@ -71,3 +65,4 @@ $details = $this->dnssecChecker->getDnssecDetails($requestedDomain);
         ]);
     }
 }
+

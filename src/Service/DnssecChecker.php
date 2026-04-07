@@ -9,6 +9,7 @@ use NetDNS2\RR\NS;
 use NetDNS2\RR\A;
 use NetDNS2\RR\AAAA;
 use NetDNS2\RR\DS;
+use NetDNS2\Packet\Response;
 
 class DnssecChecker
 {
@@ -42,50 +43,56 @@ class DnssecChecker
             }
 
             $dsRecordsRaw = $this->queryDsRecords($domain);
-            if (empty($dsRecordsRaw)) {
-                return ['enabled' => false, 'error' => 'No DS records', 'ds_records' => [], 'dnskey_records' => []];
+            $dnskeyIp = null;
+            foreach ($nsServers as $ns) {
+                if (is_array($ns) && isset($ns['ip']) && is_string($ns['ip']) && $ns['ip'] !== 'No IP resolved') {
+                    $dnskeyIp = $ns['ip'];
+                    break;
+                }
             }
+            $dnskeyRecordsRaw = $dnskeyIp ? $this->queryDnskeyRecords($domain, $dnskeyIp) : [];
 
-            $dnskeyRecordsRaw = $this->queryDnskeyRecords($domain, $nsServers[0]);
-            if (empty($dnskeyRecordsRaw)) {
-                return ['enabled' => false, 'error' => 'No DNSKEY records', 'ds_records' => [], 'dnskey_records' => []];
-            }
-
-            $enabled = $this->verifyDsMatchesDnskey($domain, $dsRecordsRaw, $dnskeyRecordsRaw);
+            $enabled = empty($dsRecordsRaw) ? false : $this->verifyDsMatchesDnskey($domain, $dsRecordsRaw, $dnskeyRecordsRaw);
+            $error = empty($dsRecordsRaw) ? 'No DS records (unsigned delegation)' : (empty($dnskeyRecordsRaw) ? 'No DNSKEY records' : null);
 
             // Format records
             $dsRecords = [];
             foreach ($dsRecordsRaw as $ds) {
-                $dsRecords[$ds->keytag] = [
-                    'digest' => $ds->digest,
-                    'digest_type' => $ds->digesttype->value,
-                    'algorithm' => $ds->algorithm->value,
-                ];
+                if (isset($ds->keytag)) {
+                    $dsRecords[$ds->keytag] = [
+                        'digest' => $ds->digest ?? '',
+                        'digest_type' => isset($ds->digesttype) ? $ds->digesttype->value : 'N/A',
+                        'algorithm' => isset($ds->algorithm) ? $ds->algorithm->value : 'N/A',
+                    ];
+                }
             }
 
             $dnskeyRecords = [];
             foreach ($dnskeyRecordsRaw as $dnskey) {
-                $dnskeyRecords[$dnskey->keytag] = [
-                    'algorithm' => $dnskey->algorithm->value,
-                    'flags' => $dnskey->flags->value,
-                    'public_key' => $dnskey->key,
-                ];
+                if (isset($dnskey->keytag)) {
+                    $dnskeyRecords[$dnskey->keytag] = [
+                        'algorithm' => isset($dnskey->algorithm) ? $dnskey->algorithm->value : 'N/A',
+                        'flags' => isset($dnskey->flags) ? $dnskey->flags->value : 'N/A',
+                        'public_key' => $dnskey->key ?? '',
+                    ];
+                }
             }
 
             return [
                 'enabled' => $enabled,
+                'error' => $error,
                 'ds_records' => $dsRecords,
                 'dnskey_records' => $dnskeyRecords,
-                'error' => null,
+                'ns_servers' => $nsServers,
             ];
         } catch (\Exception $e) {
-            return ['enabled' => null, 'error' => $e->getMessage(), 'ds_records' => [], 'dnskey_records' => []];
+            return ['enabled' => null, 'error' => $e->getMessage(), 'ds_records' => [], 'dnskey_records' => [], 'ns_servers' => []];
         }
     }
 
     private function isValidDomain(string $domain): bool
     {
-        return filter_var('http://' . $domain, FILTER_VALIDATE_URL) !== false && strlen($domain) > 0;
+        return filter_var($domain, FILTER_VALIDATE_DOMAIN, FILTER_FLAG_HOSTNAME) !== false;
     }
 
     private function getAuthoritativeNameservers(string $domain): array
@@ -96,11 +103,17 @@ class DnssecChecker
 
             foreach ($response->answer as $record) {
                 if ($record instanceof NS) {
-                    $ip = $this->getNsIp($record->nsdname);
-                    if ($ip) {
-                        $nameservers[] = $ip;
-                    }
+                    $hostname = $record->nsdname;
+                    $nameservers[] = [
+                        'hostname' => $hostname,
+                    ];
                 }
+            }
+
+            // Resolve IPs for all hostnames
+            foreach ($nameservers as &$ns) {
+                $ip = $this->getNsIp($ns['hostname']);
+                $ns['ip'] = $ip ?: 'No IP resolved';
             }
 
             return $nameservers;
@@ -174,7 +187,12 @@ class DnssecChecker
             return [];
         }
 
-        $parentNsIps = $this->getAuthoritativeNameservers($parent);
+        $parentNsIps = [];
+        foreach ($this->getAuthoritativeNameservers($parent) as $parentNs) {
+            if (is_array($parentNs) && isset($parentNs['ip']) && is_string($parentNs['ip']) && $parentNs['ip'] !== 'No IP resolved') {
+                $parentNsIps[] = $parentNs['ip'];
+            }
+        }
         if (empty($parentNsIps)) {
             return [];
         }
@@ -186,6 +204,7 @@ class DnssecChecker
                 $resolver->dnssec = false;
                 $resolver->recurse = false;
 
+                /** @var Response $response */
                 $response = $resolver->query($domain, 'DS');
 
                 $dsRecords = [];

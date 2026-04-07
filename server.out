@@ -1,0 +1,980 @@
+[Thu Apr  2 13:14:20 2026] PHP 8.3.6 Development Server (http://0.0.0.0:8000) started
+[Thu Apr  2 13:14:23 2026] 127.0.0.1:44250 Accepted
+[Thu Apr  2 13:14:23 2026] 127.0.0.1:44250 [404]: HEAD /
+[Thu Apr  2 13:14:23 2026] 127.0.0.1:44250 Closing
+[Thu Apr  2 13:17:05 2026] 127.0.0.1:49094 Accepted
+[Thu Apr  2 13:17:05 2026] 127.0.0.1:49106 Accepted
+[Thu Apr  2 13:17:05 2026] 127.0.0.1:49094 [200]: GET /dnssec-checker
+[Thu Apr  2 13:17:05 2026] 127.0.0.1:49094 Closing
+[Thu Apr  2 13:17:05 2026] 127.0.0.1:49106 [200]: GET /build/app.css
+[Thu Apr  2 13:17:05 2026] 127.0.0.1:49106 Closing
+[Thu Apr  2 13:17:05 2026] 127.0.0.1:49122 Accepted
+[Thu Apr  2 13:17:05 2026] 127.0.0.1:49122 [200]: GET /build/runtime.js
+[Thu Apr  2 13:17:05 2026] 127.0.0.1:49122 Closing
+[Thu Apr  2 13:17:06 2026] 127.0.0.1:49138 Accepted
+[Thu Apr  2 13:17:06 2026] 127.0.0.1:49142 Accepted
+[Thu Apr  2 13:17:06 2026] 127.0.0.1:49138 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 13:17:06 2026] 127.0.0.1:49142 [200]: GET /build/app.js
+[Thu Apr  2 13:17:06 2026] 127.0.0.1:49142 Closing
+[Thu Apr  2 13:17:06 2026] 127.0.0.1:49138 Closing
+[Thu Apr  2 13:17:22 2026] 127.0.0.1:34800 Accepted
+[Thu Apr  2 13:17:22 2026] 127.0.0.1:34800 [200]: GET /dnssec-checker?domain=cloud86.io
+[Thu Apr  2 13:17:22 2026] 127.0.0.1:34800 Closing
+[Thu Apr  2 13:17:22 2026] 127.0.0.1:34812 Accepted
+[Thu Apr  2 13:17:22 2026] 127.0.0.1:34820 Accepted
+[Thu Apr  2 13:17:23 2026] 127.0.0.1:34812 [200]: GET /build/app.css
+[Thu Apr  2 13:17:23 2026] 127.0.0.1:34812 Closing
+[Thu Apr  2 13:17:23 2026] 127.0.0.1:34820 [200]: GET /build/runtime.js
+[Thu Apr  2 13:17:23 2026] 127.0.0.1:34820 Closing
+[Thu Apr  2 13:17:23 2026] 127.0.0.1:34824 Accepted
+[Thu Apr  2 13:17:23 2026] 127.0.0.1:34836 Accepted
+[Thu Apr  2 13:17:23 2026] 127.0.0.1:34824 [200]: GET /build/app.js
+[Thu Apr  2 13:17:23 2026] 127.0.0.1:34836 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 13:17:23 2026] 127.0.0.1:34824 Closing
+[Thu Apr  2 13:17:23 2026] 127.0.0.1:34836 Closing
+[Thu Apr  2 13:44:55 2026] 127.0.0.1:36070 Accepted
+[Thu Apr  2 13:44:55 2026] 127.0.0.1:36072 Accepted
+[Thu Apr  2 13:44:56 2026] 127.0.0.1:36070 [200]: GET /dnssec-checker?domain=cloud86.io
+[Thu Apr  2 13:44:56 2026] 127.0.0.1:36070 Closing
+[Thu Apr  2 13:44:56 2026] 127.0.0.1:36074 Accepted
+[Thu Apr  2 13:44:56 2026] 127.0.0.1:36072 [200]: GET /build/app.css
+[Thu Apr  2 13:44:56 2026] 127.0.0.1:36072 Closing
+[Thu Apr  2 13:44:56 2026] 127.0.0.1:36074 [200]: GET /build/runtime.js
+[Thu Apr  2 13:44:56 2026] 127.0.0.1:36074 Closing
+[Thu Apr  2 13:44:56 2026] 127.0.0.1:36090 Accepted
+[Thu Apr  2 13:44:56 2026] 127.0.0.1:36106 Accepted
+[Thu Apr  2 13:44:56 2026] 127.0.0.1:36106 [200]: GET /build/app.js
+[Thu Apr  2 13:44:56 2026] 127.0.0.1:36090 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 13:44:56 2026] 127.0.0.1:36106 Closing
+[Thu Apr  2 13:44:56 2026] 127.0.0.1:36090 Closing
+[Thu Apr  2 13:51:09 2026] 127.0.0.1:40370 Accepted
+[Thu Apr  2 13:51:09 2026] 127.0.0.1:40370 [200]: GET /dnssec-checker?domain=cloud86.io
+[Thu Apr  2 13:51:09 2026] 127.0.0.1:40370 Closing
+[Thu Apr  2 13:51:09 2026] 127.0.0.1:40380 Accepted
+[Thu Apr  2 13:51:09 2026] 127.0.0.1:40390 Accepted
+[Thu Apr  2 13:51:09 2026] 127.0.0.1:40380 [200]: GET /build/app.css
+[Thu Apr  2 13:51:09 2026] 127.0.0.1:40380 Closing
+[Thu Apr  2 13:51:09 2026] 127.0.0.1:40390 [200]: GET /build/runtime.js
+[Thu Apr  2 13:51:09 2026] 127.0.0.1:40390 Closing
+[Thu Apr  2 13:51:10 2026] 127.0.0.1:40398 Accepted
+[Thu Apr  2 13:51:10 2026] 127.0.0.1:40406 Accepted
+[Thu Apr  2 13:51:10 2026] 127.0.0.1:40398 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 13:51:10 2026] 127.0.0.1:40406 [200]: GET /build/app.js
+[Thu Apr  2 13:51:10 2026] 127.0.0.1:40406 Closing
+[Thu Apr  2 13:51:10 2026] 127.0.0.1:40398 Closing
+[Thu Apr  2 13:51:12 2026] 127.0.0.1:40410 Accepted
+[Thu Apr  2 13:51:13 2026] 127.0.0.1:40410 [200]: GET /dnssec-checker?domain=cloud86.io
+[Thu Apr  2 13:51:13 2026] 127.0.0.1:40410 Closing
+[Thu Apr  2 13:51:13 2026] 127.0.0.1:40422 Accepted
+[Thu Apr  2 13:51:13 2026] 127.0.0.1:40438 Accepted
+[Thu Apr  2 13:51:13 2026] 127.0.0.1:40422 [200]: GET /build/app.css
+[Thu Apr  2 13:51:13 2026] 127.0.0.1:40422 Closing
+[Thu Apr  2 13:51:13 2026] 127.0.0.1:40438 [200]: GET /build/runtime.js
+[Thu Apr  2 13:51:13 2026] 127.0.0.1:40438 Closing
+[Thu Apr  2 13:51:13 2026] 127.0.0.1:40448 Accepted
+[Thu Apr  2 13:51:13 2026] 127.0.0.1:40454 Accepted
+[Thu Apr  2 13:51:13 2026] 127.0.0.1:40448 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 13:51:13 2026] 127.0.0.1:40454 [200]: GET /build/app.js
+[Thu Apr  2 13:51:13 2026] 127.0.0.1:40454 Closing
+[Thu Apr  2 13:51:13 2026] 127.0.0.1:40448 Closing
+[Thu Apr  2 13:54:49 2026] 127.0.0.1:52536 Accepted
+[Thu Apr  2 13:54:49 2026] 127.0.0.1:52540 Accepted
+[Thu Apr  2 13:54:49 2026] PHP Fatal error:  Cannot use NetDNS2\Packet\Response as Response because the name is already in use in /var/www/testsite/src/Service/DnssecChecker.php on line 13
+[Thu Apr  2 13:54:49 2026] 127.0.0.1:52536 [200]: GET /dnssec-checker?domain=cloud86.io - Cannot use NetDNS2\Packet\Response as Response because the name is already in use in /var/www/testsite/src/Service/DnssecChecker.php on line 13
+[Thu Apr  2 13:54:49 2026] 127.0.0.1:52536 Closing
+[Thu Apr  2 13:54:49 2026] 127.0.0.1:52540 [404]: GET /favicon.ico - No such file or directory
+[Thu Apr  2 13:54:49 2026] 127.0.0.1:52540 Closing
+[Thu Apr  2 13:54:49 2026] 127.0.0.1:52552 Accepted
+[Thu Apr  2 13:56:15 2026] 127.0.0.1:52552 Closed without sending a request; it was probably just an unused speculative preconnection
+[Thu Apr  2 13:56:15 2026] 127.0.0.1:52552 Closing
+[Thu Apr  2 14:02:08 2026] 127.0.0.1:42400 Accepted
+[Thu Apr  2 14:02:08 2026] 127.0.0.1:42414 Accepted
+[Thu Apr  2 14:02:10 2026] 127.0.0.1:42414 [200]: GET /dnssec-checker?domain=cloud86.io
+[Thu Apr  2 14:02:10 2026] 127.0.0.1:42414 Closing
+[Thu Apr  2 14:02:10 2026] 127.0.0.1:42426 Accepted
+[Thu Apr  2 14:02:10 2026] 127.0.0.1:42400 [200]: GET /build/app.css
+[Thu Apr  2 14:02:10 2026] 127.0.0.1:42400 Closing
+[Thu Apr  2 14:02:10 2026] 127.0.0.1:42426 [200]: GET /build/runtime.js
+[Thu Apr  2 14:02:10 2026] 127.0.0.1:42426 Closing
+[Thu Apr  2 14:02:10 2026] 127.0.0.1:42438 Accepted
+[Thu Apr  2 14:02:10 2026] 127.0.0.1:42440 Accepted
+[Thu Apr  2 14:02:10 2026] 127.0.0.1:42438 [200]: GET /build/app.js
+[Thu Apr  2 14:02:10 2026] 127.0.0.1:42440 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 14:02:10 2026] 127.0.0.1:42438 Closing
+[Thu Apr  2 14:02:10 2026] 127.0.0.1:42440 Closing
+[Thu Apr  2 14:02:12 2026] 127.0.0.1:42444 Accepted
+[Thu Apr  2 14:02:13 2026] 127.0.0.1:42444 [200]: GET /dnssec-checker?domain=cloud86.io
+[Thu Apr  2 14:02:13 2026] 127.0.0.1:42444 Closing
+[Thu Apr  2 14:02:13 2026] 127.0.0.1:42454 Accepted
+[Thu Apr  2 14:02:13 2026] 127.0.0.1:42466 Accepted
+[Thu Apr  2 14:02:13 2026] 127.0.0.1:42454 [200]: GET /build/app.css
+[Thu Apr  2 14:02:13 2026] 127.0.0.1:42454 Closing
+[Thu Apr  2 14:02:13 2026] 127.0.0.1:42466 [200]: GET /build/runtime.js
+[Thu Apr  2 14:02:13 2026] 127.0.0.1:42466 Closing
+[Thu Apr  2 14:02:13 2026] 127.0.0.1:42474 Accepted
+[Thu Apr  2 14:02:13 2026] 127.0.0.1:42474 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 14:02:13 2026] 127.0.0.1:42482 Accepted
+[Thu Apr  2 14:02:13 2026] 127.0.0.1:42482 [200]: GET /build/app.js
+[Thu Apr  2 14:02:13 2026] 127.0.0.1:42482 Closing
+[Thu Apr  2 14:02:13 2026] 127.0.0.1:42474 Closing
+[Thu Apr  2 14:02:19 2026] 127.0.0.1:58806 Accepted
+[Thu Apr  2 14:02:19 2026] 127.0.0.1:58806 [200]: GET /dnssec-checker?domain=voornu.nu
+[Thu Apr  2 14:02:19 2026] 127.0.0.1:58806 Closing
+[Thu Apr  2 14:02:19 2026] 127.0.0.1:58816 Accepted
+[Thu Apr  2 14:02:19 2026] 127.0.0.1:58818 Accepted
+[Thu Apr  2 14:02:19 2026] 127.0.0.1:58816 [200]: GET /build/app.css
+[Thu Apr  2 14:02:19 2026] 127.0.0.1:58816 Closing
+[Thu Apr  2 14:02:19 2026] 127.0.0.1:58818 [200]: GET /build/runtime.js
+[Thu Apr  2 14:02:19 2026] 127.0.0.1:58818 Closing
+[Thu Apr  2 14:02:20 2026] 127.0.0.1:58834 Accepted
+[Thu Apr  2 14:02:20 2026] 127.0.0.1:58848 Accepted
+[Thu Apr  2 14:02:20 2026] 127.0.0.1:58834 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 14:02:20 2026] 127.0.0.1:58848 [200]: GET /build/app.js
+[Thu Apr  2 14:02:20 2026] 127.0.0.1:58848 Closing
+[Thu Apr  2 14:02:20 2026] 127.0.0.1:58834 Closing
+[Thu Apr  2 14:11:26 2026] 127.0.0.1:45478 Accepted
+[Thu Apr  2 14:11:26 2026] 127.0.0.1:45488 Accepted
+[Thu Apr  2 14:11:27 2026] 127.0.0.1:45478 [200]: GET /dnssec-checker?domain=cloud86
+[Thu Apr  2 14:11:27 2026] 127.0.0.1:45478 Closing
+[Thu Apr  2 14:11:27 2026] 127.0.0.1:45492 Accepted
+[Thu Apr  2 14:11:28 2026] 127.0.0.1:45492 [200]: GET /build/runtime.js
+[Thu Apr  2 14:11:28 2026] 127.0.0.1:45488 [200]: GET /build/app.css
+[Thu Apr  2 14:11:28 2026] 127.0.0.1:45492 Closing
+[Thu Apr  2 14:11:28 2026] 127.0.0.1:45488 Closing
+[Thu Apr  2 14:11:28 2026] 127.0.0.1:45504 Accepted
+[Thu Apr  2 14:11:28 2026] 127.0.0.1:45508 Accepted
+[Thu Apr  2 14:11:28 2026] 127.0.0.1:45504 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 14:11:28 2026] 127.0.0.1:45508 [200]: GET /build/app.js
+[Thu Apr  2 14:11:28 2026] 127.0.0.1:45508 Closing
+[Thu Apr  2 14:11:28 2026] 127.0.0.1:45504 Closing
+[Thu Apr  2 14:11:32 2026] 127.0.0.1:45518 Accepted
+[Thu Apr  2 14:11:32 2026] 127.0.0.1:45518 [200]: GET /dnssec-checker?domain=cloud86.io
+[Thu Apr  2 14:11:32 2026] 127.0.0.1:45518 Closing
+[Thu Apr  2 14:11:32 2026] 127.0.0.1:45530 Accepted
+[Thu Apr  2 14:11:32 2026] 127.0.0.1:45536 Accepted
+[Thu Apr  2 14:11:32 2026] 127.0.0.1:45530 [200]: GET /build/app.css
+[Thu Apr  2 14:11:32 2026] 127.0.0.1:45530 Closing
+[Thu Apr  2 14:11:32 2026] 127.0.0.1:45536 [200]: GET /build/runtime.js
+[Thu Apr  2 14:11:32 2026] 127.0.0.1:45536 Closing
+[Thu Apr  2 14:11:33 2026] 127.0.0.1:45538 Accepted
+[Thu Apr  2 14:11:33 2026] 127.0.0.1:45550 Accepted
+[Thu Apr  2 14:11:33 2026] 127.0.0.1:45538 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 14:11:33 2026] 127.0.0.1:45550 [200]: GET /build/app.js
+[Thu Apr  2 14:11:33 2026] 127.0.0.1:45550 Closing
+[Thu Apr  2 14:11:33 2026] 127.0.0.1:45538 Closing
+[Thu Apr  2 14:32:46 2026] 127.0.0.1:52886 Accepted
+[Thu Apr  2 14:32:46 2026] 127.0.0.1:52898 Accepted
+[Thu Apr  2 14:32:46 2026] 127.0.0.1:52886 [200]: GET /dnssec-checker?domain=casperwebsite.nl
+[Thu Apr  2 14:32:46 2026] 127.0.0.1:52886 Closing
+[Thu Apr  2 14:32:46 2026] 127.0.0.1:52900 Accepted
+[Thu Apr  2 14:32:46 2026] 127.0.0.1:52898 [200]: GET /build/app.css
+[Thu Apr  2 14:32:46 2026] 127.0.0.1:52898 Closing
+[Thu Apr  2 14:32:46 2026] 127.0.0.1:52900 [200]: GET /build/runtime.js
+[Thu Apr  2 14:32:46 2026] 127.0.0.1:52900 Closing
+[Thu Apr  2 14:32:46 2026] 127.0.0.1:52916 Accepted
+[Thu Apr  2 14:32:46 2026] 127.0.0.1:52926 Accepted
+[Thu Apr  2 14:32:46 2026] 127.0.0.1:52926 [200]: GET /build/app.js
+[Thu Apr  2 14:32:46 2026] 127.0.0.1:52916 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 14:32:46 2026] 127.0.0.1:52926 Closing
+[Thu Apr  2 14:32:46 2026] 127.0.0.1:52916 Closing
+[Thu Apr  2 14:33:21 2026] 127.0.0.1:57500 Accepted
+[Thu Apr  2 14:33:21 2026] 127.0.0.1:57516 Accepted
+[Thu Apr  2 14:33:22 2026] 127.0.0.1:57500 [200]: GET /dnssec-checker?domain=cloud86.io
+[Thu Apr  2 14:33:22 2026] 127.0.0.1:57500 Closing
+[Thu Apr  2 14:33:22 2026] 127.0.0.1:57526 Accepted
+[Thu Apr  2 14:33:22 2026] 127.0.0.1:57516 [200]: GET /build/app.css
+[Thu Apr  2 14:33:22 2026] 127.0.0.1:57516 Closing
+[Thu Apr  2 14:33:22 2026] 127.0.0.1:57526 [200]: GET /build/runtime.js
+[Thu Apr  2 14:33:22 2026] 127.0.0.1:57526 Closing
+[Thu Apr  2 14:33:22 2026] 127.0.0.1:47252 Accepted
+[Thu Apr  2 14:33:22 2026] 127.0.0.1:47260 Accepted
+[Thu Apr  2 14:33:22 2026] 127.0.0.1:47260 [200]: GET /build/app.js
+[Thu Apr  2 14:33:22 2026] 127.0.0.1:47252 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 14:33:22 2026] 127.0.0.1:47260 Closing
+[Thu Apr  2 14:33:22 2026] 127.0.0.1:47252 Closing
+[Thu Apr  2 15:08:43 2026] 127.0.0.1:34546 Accepted
+[Thu Apr  2 15:08:43 2026] 127.0.0.1:34562 Accepted
+[Thu Apr  2 15:08:44 2026] 127.0.0.1:34562 [200]: GET /dnssec-checker?domain=cloud86.io
+[Thu Apr  2 15:08:44 2026] 127.0.0.1:34562 Closing
+[Thu Apr  2 15:08:44 2026] 127.0.0.1:34578 Accepted
+[Thu Apr  2 15:08:44 2026] 127.0.0.1:34546 [200]: GET /build/app.css
+[Thu Apr  2 15:08:44 2026] 127.0.0.1:34578 [200]: GET /build/runtime.js
+[Thu Apr  2 15:08:44 2026] 127.0.0.1:34546 Closing
+[Thu Apr  2 15:08:44 2026] 127.0.0.1:34578 Closing
+[Thu Apr  2 15:08:44 2026] 127.0.0.1:34582 Accepted
+[Thu Apr  2 15:08:44 2026] 127.0.0.1:34582 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 15:08:44 2026] 127.0.0.1:34586 Accepted
+[Thu Apr  2 15:08:44 2026] 127.0.0.1:34586 [200]: GET /build/app.js
+[Thu Apr  2 15:08:44 2026] 127.0.0.1:34582 Closing
+[Thu Apr  2 15:08:44 2026] 127.0.0.1:34586 Closing
+[Thu Apr  2 15:09:40 2026] 127.0.0.1:53962 Accepted
+[Thu Apr  2 15:09:40 2026] 127.0.0.1:53978 Accepted
+[Thu Apr  2 15:09:41 2026] 127.0.0.1:53962 [500]: GET /dnssec-checker?domain=cloud86.io
+[Thu Apr  2 15:09:41 2026] 127.0.0.1:53962 Closing
+[Thu Apr  2 15:09:41 2026] 127.0.0.1:53994 Accepted
+[Thu Apr  2 15:10:47 2026] 127.0.0.1:53994 Closed without sending a request; it was probably just an unused speculative preconnection
+[Thu Apr  2 15:10:47 2026] 127.0.0.1:53994 Closing
+[Thu Apr  2 15:10:47 2026] 127.0.0.1:53978 Closed without sending a request; it was probably just an unused speculative preconnection
+[Thu Apr  2 15:10:47 2026] 127.0.0.1:53978 Closing
+[Thu Apr  2 15:14:04 2026] 127.0.0.1:53480 Accepted
+[Thu Apr  2 15:14:04 2026] 127.0.0.1:53494 Accepted
+[Thu Apr  2 15:14:05 2026] 127.0.0.1:53480 [200]: GET /dnssec-checker?domain=cloud86.io
+[Thu Apr  2 15:14:05 2026] 127.0.0.1:53480 Closing
+[Thu Apr  2 15:14:05 2026] 127.0.0.1:53498 Accepted
+[Thu Apr  2 15:14:05 2026] 127.0.0.1:53494 [200]: GET /build/app.css
+[Thu Apr  2 15:14:05 2026] 127.0.0.1:53494 Closing
+[Thu Apr  2 15:14:05 2026] 127.0.0.1:53498 [200]: GET /build/runtime.js
+[Thu Apr  2 15:14:05 2026] 127.0.0.1:53498 Closing
+[Thu Apr  2 15:14:05 2026] 127.0.0.1:53500 Accepted
+[Thu Apr  2 15:14:05 2026] 127.0.0.1:53502 Accepted
+[Thu Apr  2 15:14:05 2026] 127.0.0.1:53500 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 15:14:05 2026] 127.0.0.1:53502 [200]: GET /build/app.js
+[Thu Apr  2 15:14:05 2026] 127.0.0.1:53502 Closing
+[Thu Apr  2 15:14:05 2026] 127.0.0.1:53500 Closing
+[Thu Apr  2 15:14:08 2026] 127.0.0.1:53512 Accepted
+[Thu Apr  2 15:14:08 2026] 127.0.0.1:53512 [200]: GET /dnssec-checker?domain=cloud86.io
+[Thu Apr  2 15:14:08 2026] 127.0.0.1:53512 Closing
+[Thu Apr  2 15:14:08 2026] 127.0.0.1:53520 Accepted
+[Thu Apr  2 15:14:08 2026] 127.0.0.1:53536 Accepted
+[Thu Apr  2 15:14:08 2026] 127.0.0.1:53520 [200]: GET /build/app.css
+[Thu Apr  2 15:14:08 2026] 127.0.0.1:53520 Closing
+[Thu Apr  2 15:14:08 2026] 127.0.0.1:53536 [200]: GET /build/runtime.js
+[Thu Apr  2 15:14:08 2026] 127.0.0.1:53536 Closing
+[Thu Apr  2 15:14:09 2026] 127.0.0.1:46712 Accepted
+[Thu Apr  2 15:14:09 2026] 127.0.0.1:46720 Accepted
+[Thu Apr  2 15:14:09 2026] 127.0.0.1:46720 [200]: GET /build/app.js
+[Thu Apr  2 15:14:09 2026] 127.0.0.1:46712 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 15:14:09 2026] 127.0.0.1:46720 Closing
+[Thu Apr  2 15:14:09 2026] 127.0.0.1:46712 Closing
+[Thu Apr  2 15:14:11 2026] 127.0.0.1:46732 Accepted
+[Thu Apr  2 15:14:12 2026] 127.0.0.1:46732 [200]: GET /dnssec-checker?domain=cloud86.io
+[Thu Apr  2 15:14:12 2026] 127.0.0.1:46732 Closing
+[Thu Apr  2 15:14:12 2026] 127.0.0.1:46744 Accepted
+[Thu Apr  2 15:14:12 2026] 127.0.0.1:46750 Accepted
+[Thu Apr  2 15:14:12 2026] 127.0.0.1:46744 [200]: GET /build/app.css
+[Thu Apr  2 15:14:12 2026] 127.0.0.1:46744 Closing
+[Thu Apr  2 15:14:12 2026] 127.0.0.1:46750 [200]: GET /build/runtime.js
+[Thu Apr  2 15:14:12 2026] 127.0.0.1:46750 Closing
+[Thu Apr  2 15:14:12 2026] 127.0.0.1:46760 Accepted
+[Thu Apr  2 15:14:12 2026] 127.0.0.1:46768 Accepted
+[Thu Apr  2 15:14:12 2026] 127.0.0.1:46760 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 15:14:12 2026] 127.0.0.1:46768 [200]: GET /build/app.js
+[Thu Apr  2 15:14:12 2026] 127.0.0.1:46768 Closing
+[Thu Apr  2 15:14:12 2026] 127.0.0.1:46760 Closing
+[Thu Apr  2 15:14:18 2026] 127.0.0.1:48242 Accepted
+[Thu Apr  2 15:14:18 2026] 127.0.0.1:48258 Accepted
+[Thu Apr  2 15:14:19 2026] 127.0.0.1:48242 [200]: GET /dnssec-checker?domain=casperwebsite.nl
+[Thu Apr  2 15:14:19 2026] 127.0.0.1:48242 Closing
+[Thu Apr  2 15:14:19 2026] 127.0.0.1:48272 Accepted
+[Thu Apr  2 15:14:19 2026] 127.0.0.1:48258 [200]: GET /build/app.css
+[Thu Apr  2 15:14:19 2026] 127.0.0.1:48258 Closing
+[Thu Apr  2 15:14:19 2026] 127.0.0.1:48272 [200]: GET /build/runtime.js
+[Thu Apr  2 15:14:19 2026] 127.0.0.1:48272 Closing
+[Thu Apr  2 15:14:19 2026] 127.0.0.1:48284 Accepted
+[Thu Apr  2 15:14:19 2026] 127.0.0.1:48296 Accepted
+[Thu Apr  2 15:14:19 2026] 127.0.0.1:48284 [200]: GET /build/app.js
+[Thu Apr  2 15:14:19 2026] 127.0.0.1:48296 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 15:14:19 2026] 127.0.0.1:48284 Closing
+[Thu Apr  2 15:14:19 2026] 127.0.0.1:48296 Closing
+[Thu Apr  2 15:14:23 2026] 127.0.0.1:48312 Accepted
+[Thu Apr  2 15:14:24 2026] 127.0.0.1:48312 [200]: GET /dnssec-checker?domain=cloudflare.com
+[Thu Apr  2 15:14:24 2026] 127.0.0.1:48312 Closing
+[Thu Apr  2 15:14:24 2026] 127.0.0.1:48324 Accepted
+[Thu Apr  2 15:14:24 2026] 127.0.0.1:48328 Accepted
+[Thu Apr  2 15:14:24 2026] 127.0.0.1:48324 [200]: GET /build/app.css
+[Thu Apr  2 15:14:24 2026] 127.0.0.1:48324 Closing
+[Thu Apr  2 15:14:24 2026] 127.0.0.1:48328 [200]: GET /build/runtime.js
+[Thu Apr  2 15:14:24 2026] 127.0.0.1:48328 Closing
+[Thu Apr  2 15:14:25 2026] 127.0.0.1:48342 Accepted
+[Thu Apr  2 15:14:25 2026] 127.0.0.1:48352 Accepted
+[Thu Apr  2 15:14:25 2026] 127.0.0.1:48342 [200]: GET /build/app.js
+[Thu Apr  2 15:14:25 2026] 127.0.0.1:48352 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 15:14:25 2026] 127.0.0.1:48342 Closing
+[Thu Apr  2 15:14:25 2026] 127.0.0.1:48352 Closing
+[Thu Apr  2 15:15:58 2026] 127.0.0.1:58896 Accepted
+[Thu Apr  2 15:15:58 2026] 127.0.0.1:58906 Accepted
+[Thu Apr  2 15:15:59 2026] 127.0.0.1:58906 [200]: GET /dnssec-checker?domain=cloudflare.com
+[Thu Apr  2 15:15:59 2026] 127.0.0.1:58906 Closing
+[Thu Apr  2 15:15:59 2026] 127.0.0.1:58910 Accepted
+[Thu Apr  2 15:15:59 2026] 127.0.0.1:58896 [200]: GET /build/app.css
+[Thu Apr  2 15:15:59 2026] 127.0.0.1:58896 Closing
+[Thu Apr  2 15:15:59 2026] 127.0.0.1:58910 [200]: GET /build/runtime.js
+[Thu Apr  2 15:15:59 2026] 127.0.0.1:58910 Closing
+[Thu Apr  2 15:15:59 2026] 127.0.0.1:58912 Accepted
+[Thu Apr  2 15:15:59 2026] 127.0.0.1:58926 Accepted
+[Thu Apr  2 15:15:59 2026] 127.0.0.1:58912 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 15:15:59 2026] 127.0.0.1:58926 [200]: GET /build/app.js
+[Thu Apr  2 15:15:59 2026] 127.0.0.1:58926 Closing
+[Thu Apr  2 15:15:59 2026] 127.0.0.1:58912 Closing
+[Thu Apr  2 15:16:10 2026] 127.0.0.1:35126 Accepted
+[Thu Apr  2 15:16:10 2026] 127.0.0.1:35126 [200]: GET /dnssec-checker?domain=casperwebsite.nl
+[Thu Apr  2 15:16:10 2026] 127.0.0.1:35126 Closing
+[Thu Apr  2 15:16:10 2026] 127.0.0.1:35142 Accepted
+[Thu Apr  2 15:16:10 2026] 127.0.0.1:35146 Accepted
+[Thu Apr  2 15:16:10 2026] 127.0.0.1:35142 [200]: GET /build/app.css
+[Thu Apr  2 15:16:10 2026] 127.0.0.1:35142 Closing
+[Thu Apr  2 15:16:10 2026] 127.0.0.1:35146 [200]: GET /build/runtime.js
+[Thu Apr  2 15:16:10 2026] 127.0.0.1:35146 Closing
+[Thu Apr  2 15:16:10 2026] 127.0.0.1:35156 Accepted
+[Thu Apr  2 15:16:10 2026] 127.0.0.1:35156 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 15:16:10 2026] 127.0.0.1:35162 Accepted
+[Thu Apr  2 15:16:10 2026] 127.0.0.1:35162 [200]: GET /build/app.js
+[Thu Apr  2 15:16:10 2026] 127.0.0.1:35162 Closing
+[Thu Apr  2 15:16:10 2026] 127.0.0.1:35156 Closing
+[Thu Apr  2 15:17:55 2026] 127.0.0.1:37386 Accepted
+[Thu Apr  2 15:17:55 2026] 127.0.0.1:37390 Accepted
+[Thu Apr  2 15:17:56 2026] 127.0.0.1:37386 [500]: GET /dnssec-checker?domain=casperwebsite.nl
+[Thu Apr  2 15:17:56 2026] 127.0.0.1:37386 Closing
+[Thu Apr  2 15:17:56 2026] 127.0.0.1:37404 Accepted
+[Thu Apr  2 15:19:29 2026] 127.0.0.1:37404 Closed without sending a request; it was probably just an unused speculative preconnection
+[Thu Apr  2 15:19:29 2026] 127.0.0.1:37404 Closing
+[Thu Apr  2 15:19:29 2026] 127.0.0.1:37390 Closed without sending a request; it was probably just an unused speculative preconnection
+[Thu Apr  2 15:19:29 2026] 127.0.0.1:37390 Closing
+[Thu Apr  2 15:21:43 2026] 127.0.0.1:58752 Accepted
+[Thu Apr  2 15:21:43 2026] 127.0.0.1:58754 Accepted
+[Thu Apr  2 15:21:44 2026] 127.0.0.1:58752 [500]: GET /dnssec-checker?domain=casperwebsite.nl
+[Thu Apr  2 15:21:44 2026] 127.0.0.1:58752 Closing
+[Thu Apr  2 15:21:44 2026] 127.0.0.1:58762 Accepted
+[Thu Apr  2 15:24:21 2026] 127.0.0.1:58762 Closed without sending a request; it was probably just an unused speculative preconnection
+[Thu Apr  2 15:24:21 2026] 127.0.0.1:58762 Closing
+[Thu Apr  2 15:24:21 2026] 127.0.0.1:58754 Closed without sending a request; it was probably just an unused speculative preconnection
+[Thu Apr  2 15:24:21 2026] 127.0.0.1:58754 Closing
+[Thu Apr  2 15:37:26 2026] 127.0.0.1:42720 Accepted
+[Thu Apr  2 15:37:26 2026] 127.0.0.1:42736 Accepted
+[Thu Apr  2 15:37:27 2026] 127.0.0.1:42720 [200]: GET /dnssec-checker?domain=casperwebsite.nl
+[Thu Apr  2 15:37:27 2026] 127.0.0.1:42720 Closing
+[Thu Apr  2 15:37:27 2026] 127.0.0.1:42748 Accepted
+[Thu Apr  2 15:37:27 2026] 127.0.0.1:42736 [200]: GET /build/app.css
+[Thu Apr  2 15:37:27 2026] 127.0.0.1:42736 Closing
+[Thu Apr  2 15:37:27 2026] 127.0.0.1:42748 [200]: GET /build/runtime.js
+[Thu Apr  2 15:37:27 2026] 127.0.0.1:42748 Closing
+[Thu Apr  2 15:37:27 2026] 127.0.0.1:42752 Accepted
+[Thu Apr  2 15:37:27 2026] 127.0.0.1:42754 Accepted
+[Thu Apr  2 15:37:27 2026] 127.0.0.1:42752 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 15:37:27 2026] 127.0.0.1:42754 [200]: GET /build/app.js
+[Thu Apr  2 15:37:27 2026] 127.0.0.1:42754 Closing
+[Thu Apr  2 15:37:27 2026] 127.0.0.1:42752 Closing
+[Thu Apr  2 15:37:35 2026] 127.0.0.1:48886 Accepted
+[Thu Apr  2 15:37:36 2026] 127.0.0.1:48886 [200]: GET /dnssec-checker?domain=cloud86.io
+[Thu Apr  2 15:37:36 2026] 127.0.0.1:48886 Closing
+[Thu Apr  2 15:37:36 2026] 127.0.0.1:48888 Accepted
+[Thu Apr  2 15:37:36 2026] 127.0.0.1:48904 Accepted
+[Thu Apr  2 15:37:36 2026] 127.0.0.1:48888 [200]: GET /build/app.css
+[Thu Apr  2 15:37:36 2026] 127.0.0.1:48888 Closing
+[Thu Apr  2 15:37:36 2026] 127.0.0.1:48904 [200]: GET /build/runtime.js
+[Thu Apr  2 15:37:36 2026] 127.0.0.1:48904 Closing
+[Thu Apr  2 15:37:36 2026] 127.0.0.1:48912 Accepted
+[Thu Apr  2 15:37:36 2026] 127.0.0.1:48912 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 15:37:36 2026] 127.0.0.1:48920 Accepted
+[Thu Apr  2 15:37:36 2026] 127.0.0.1:48920 [200]: GET /build/app.js
+[Thu Apr  2 15:37:36 2026] 127.0.0.1:48912 Closing
+[Thu Apr  2 15:37:36 2026] 127.0.0.1:48920 Closing
+[Thu Apr  2 15:37:52 2026] 127.0.0.1:44292 Accepted
+[Thu Apr  2 15:37:52 2026] 127.0.0.1:44292 [200]: GET /dnssec-checker?domain=voornu.nu
+[Thu Apr  2 15:37:52 2026] 127.0.0.1:44292 Closing
+[Thu Apr  2 15:37:52 2026] 127.0.0.1:44306 Accepted
+[Thu Apr  2 15:37:52 2026] 127.0.0.1:44306 [200]: GET /build/app.css
+[Thu Apr  2 15:37:52 2026] 127.0.0.1:44306 Closing
+[Thu Apr  2 15:37:52 2026] 127.0.0.1:44322 Accepted
+[Thu Apr  2 15:37:52 2026] 127.0.0.1:44322 [200]: GET /build/runtime.js
+[Thu Apr  2 15:37:52 2026] 127.0.0.1:44322 Closing
+[Thu Apr  2 15:37:52 2026] 127.0.0.1:44330 Accepted
+[Thu Apr  2 15:37:52 2026] 127.0.0.1:44332 Accepted
+[Thu Apr  2 15:37:52 2026] 127.0.0.1:44330 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 15:37:52 2026] 127.0.0.1:44332 [200]: GET /build/app.js
+[Thu Apr  2 15:37:52 2026] 127.0.0.1:44332 Closing
+[Thu Apr  2 15:37:52 2026] 127.0.0.1:44330 Closing
+[Thu Apr  2 15:37:57 2026] 127.0.0.1:48516 Accepted
+[Thu Apr  2 15:37:57 2026] 127.0.0.1:48524 Accepted
+[Thu Apr  2 15:37:57 2026] 127.0.0.1:48516 [200]: GET /dnssec-checker?domain=voorme.nu
+[Thu Apr  2 15:37:57 2026] 127.0.0.1:48516 Closing
+[Thu Apr  2 15:37:57 2026] 127.0.0.1:48524 [200]: GET /build/app.css
+[Thu Apr  2 15:37:57 2026] 127.0.0.1:48524 Closing
+[Thu Apr  2 15:37:57 2026] 127.0.0.1:48530 Accepted
+[Thu Apr  2 15:37:57 2026] 127.0.0.1:48530 [200]: GET /build/runtime.js
+[Thu Apr  2 15:37:57 2026] 127.0.0.1:48530 Closing
+[Thu Apr  2 15:37:57 2026] 127.0.0.1:48538 Accepted
+[Thu Apr  2 15:37:57 2026] 127.0.0.1:48538 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 15:37:57 2026] 127.0.0.1:48546 Accepted
+[Thu Apr  2 15:37:57 2026] 127.0.0.1:48546 [200]: GET /build/app.js
+[Thu Apr  2 15:37:57 2026] 127.0.0.1:48546 Closing
+[Thu Apr  2 15:37:57 2026] 127.0.0.1:48538 Closing
+[Thu Apr  2 15:37:59 2026] 127.0.0.1:48560 Accepted
+[Thu Apr  2 15:37:59 2026] 127.0.0.1:48576 Accepted
+[Thu Apr  2 15:37:59 2026] 127.0.0.1:48560 [200]: GET /dnssec-checker?domain=voorme.nu
+[Thu Apr  2 15:37:59 2026] 127.0.0.1:48560 Closing
+[Thu Apr  2 15:37:59 2026] 127.0.0.1:48576 [200]: GET /build/app.css
+[Thu Apr  2 15:37:59 2026] 127.0.0.1:48576 Closing
+[Thu Apr  2 15:37:59 2026] 127.0.0.1:48584 Accepted
+[Thu Apr  2 15:37:59 2026] 127.0.0.1:48584 [200]: GET /build/runtime.js
+[Thu Apr  2 15:37:59 2026] 127.0.0.1:48584 Closing
+[Thu Apr  2 15:38:00 2026] 127.0.0.1:48592 Accepted
+[Thu Apr  2 15:38:00 2026] 127.0.0.1:48598 Accepted
+[Thu Apr  2 15:38:00 2026] 127.0.0.1:48592 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 15:38:00 2026] 127.0.0.1:48598 [200]: GET /build/app.js
+[Thu Apr  2 15:38:00 2026] 127.0.0.1:48592 Closing
+[Thu Apr  2 15:38:00 2026] 127.0.0.1:48598 Closing
+[Thu Apr  2 15:38:05 2026] 127.0.0.1:48604 Accepted
+[Thu Apr  2 15:38:06 2026] 127.0.0.1:48604 [200]: GET /dnssec-checker?domain=vannu.nl
+[Thu Apr  2 15:38:06 2026] 127.0.0.1:48604 Closing
+[Thu Apr  2 15:38:06 2026] 127.0.0.1:48610 Accepted
+[Thu Apr  2 15:38:06 2026] 127.0.0.1:48612 Accepted
+[Thu Apr  2 15:38:06 2026] 127.0.0.1:48610 [200]: GET /build/app.css
+[Thu Apr  2 15:38:06 2026] 127.0.0.1:48610 Closing
+[Thu Apr  2 15:38:06 2026] 127.0.0.1:48612 [200]: GET /build/runtime.js
+[Thu Apr  2 15:38:06 2026] 127.0.0.1:48612 Closing
+[Thu Apr  2 15:38:06 2026] 127.0.0.1:40348 Accepted
+[Thu Apr  2 15:38:06 2026] 127.0.0.1:40362 Accepted
+[Thu Apr  2 15:38:06 2026] 127.0.0.1:40348 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 15:38:06 2026] 127.0.0.1:40362 [200]: GET /build/app.js
+[Thu Apr  2 15:38:06 2026] 127.0.0.1:40362 Closing
+[Thu Apr  2 15:38:06 2026] 127.0.0.1:40348 Closing
+[Thu Apr  2 15:38:26 2026] 127.0.0.1:57638 Accepted
+[Thu Apr  2 15:38:26 2026] 127.0.0.1:57648 Accepted
+[Thu Apr  2 15:38:27 2026] 127.0.0.1:57638 [200]: GET /dnssec-checker?domain=cloud86.io
+[Thu Apr  2 15:38:27 2026] 127.0.0.1:57638 Closing
+[Thu Apr  2 15:38:27 2026] 127.0.0.1:57654 Accepted
+[Thu Apr  2 15:38:27 2026] 127.0.0.1:57648 [200]: GET /build/app.css
+[Thu Apr  2 15:38:27 2026] 127.0.0.1:57648 Closing
+[Thu Apr  2 15:38:27 2026] 127.0.0.1:57654 [200]: GET /build/runtime.js
+[Thu Apr  2 15:38:27 2026] 127.0.0.1:57654 Closing
+[Thu Apr  2 15:38:28 2026] 127.0.0.1:57662 Accepted
+[Thu Apr  2 15:38:28 2026] 127.0.0.1:57678 Accepted
+[Thu Apr  2 15:38:28 2026] 127.0.0.1:57662 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 15:38:28 2026] 127.0.0.1:57678 [200]: GET /build/app.js
+[Thu Apr  2 15:38:28 2026] 127.0.0.1:57678 Closing
+[Thu Apr  2 15:38:28 2026] 127.0.0.1:57662 Closing
+[Thu Apr  2 15:44:22 2026] 127.0.0.1:57154 Accepted
+[Thu Apr  2 15:44:22 2026] 127.0.0.1:57170 Accepted
+[Thu Apr  2 15:44:23 2026] 127.0.0.1:57170 [200]: GET /dnssec-checker?domain=cloud86.io
+[Thu Apr  2 15:44:23 2026] 127.0.0.1:57170 Closing
+[Thu Apr  2 15:44:23 2026] 127.0.0.1:57172 Accepted
+[Thu Apr  2 15:44:23 2026] 127.0.0.1:57154 [200]: GET /build/app.css
+[Thu Apr  2 15:44:23 2026] 127.0.0.1:57154 Closing
+[Thu Apr  2 15:44:23 2026] 127.0.0.1:57172 [200]: GET /build/runtime.js
+[Thu Apr  2 15:44:23 2026] 127.0.0.1:57172 Closing
+[Thu Apr  2 15:44:23 2026] 127.0.0.1:57178 Accepted
+[Thu Apr  2 15:44:23 2026] 127.0.0.1:57178 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 15:44:23 2026] 127.0.0.1:57182 Accepted
+[Thu Apr  2 15:44:23 2026] 127.0.0.1:57178 Closing
+[Thu Apr  2 15:44:23 2026] 127.0.0.1:57182 [200]: GET /build/app.js
+[Thu Apr  2 15:44:23 2026] 127.0.0.1:57182 Closing
+[Thu Apr  2 15:44:26 2026] 127.0.0.1:57194 Accepted
+[Thu Apr  2 15:44:27 2026] 127.0.0.1:57194 [200]: GET /dnssec-checker?domain=cloud86.io
+[Thu Apr  2 15:44:27 2026] 127.0.0.1:57194 Closing
+[Thu Apr  2 15:44:27 2026] 127.0.0.1:57200 Accepted
+[Thu Apr  2 15:44:27 2026] 127.0.0.1:57212 Accepted
+[Thu Apr  2 15:44:27 2026] 127.0.0.1:57200 [200]: GET /build/app.css
+[Thu Apr  2 15:44:27 2026] 127.0.0.1:57200 Closing
+[Thu Apr  2 15:44:27 2026] 127.0.0.1:57212 [200]: GET /build/runtime.js
+[Thu Apr  2 15:44:27 2026] 127.0.0.1:57212 Closing
+[Thu Apr  2 15:44:27 2026] 127.0.0.1:57224 Accepted
+[Thu Apr  2 15:44:27 2026] 127.0.0.1:57230 Accepted
+[Thu Apr  2 15:44:27 2026] 127.0.0.1:57224 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 15:44:27 2026] 127.0.0.1:57230 [200]: GET /build/app.js
+[Thu Apr  2 15:44:27 2026] 127.0.0.1:57230 Closing
+[Thu Apr  2 15:44:27 2026] 127.0.0.1:57224 Closing
+[Thu Apr  2 15:44:34 2026] 127.0.0.1:37996 Accepted
+[Thu Apr  2 15:44:35 2026] 127.0.0.1:37996 [200]: GET /dnssec-checker?domain=casperwebsite.nl
+[Thu Apr  2 15:44:35 2026] 127.0.0.1:37996 Closing
+[Thu Apr  2 15:44:35 2026] 127.0.0.1:38004 Accepted
+[Thu Apr  2 15:44:35 2026] 127.0.0.1:38014 Accepted
+[Thu Apr  2 15:44:35 2026] 127.0.0.1:38004 [200]: GET /build/app.css
+[Thu Apr  2 15:44:35 2026] 127.0.0.1:38004 Closing
+[Thu Apr  2 15:44:35 2026] 127.0.0.1:38014 [200]: GET /build/runtime.js
+[Thu Apr  2 15:44:35 2026] 127.0.0.1:38014 Closing
+[Thu Apr  2 15:44:35 2026] 127.0.0.1:38020 Accepted
+[Thu Apr  2 15:44:35 2026] 127.0.0.1:38030 Accepted
+[Thu Apr  2 15:44:35 2026] 127.0.0.1:38030 [200]: GET /build/app.js
+[Thu Apr  2 15:44:35 2026] 127.0.0.1:38020 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 15:44:35 2026] 127.0.0.1:38030 Closing
+[Thu Apr  2 15:44:35 2026] 127.0.0.1:38020 Closing
+[Thu Apr  2 15:44:43 2026] 127.0.0.1:35430 Accepted
+[Thu Apr  2 15:44:43 2026] 127.0.0.1:35440 Accepted
+[Thu Apr  2 15:44:44 2026] 127.0.0.1:35430 [200]: GET /dnssec-checker?domain=cloudflare.com
+[Thu Apr  2 15:44:44 2026] 127.0.0.1:35430 Closing
+[Thu Apr  2 15:44:44 2026] 127.0.0.1:35450 Accepted
+[Thu Apr  2 15:44:44 2026] 127.0.0.1:35440 [200]: GET /build/app.css
+[Thu Apr  2 15:44:44 2026] 127.0.0.1:35440 Closing
+[Thu Apr  2 15:44:44 2026] 127.0.0.1:35450 [200]: GET /build/runtime.js
+[Thu Apr  2 15:44:44 2026] 127.0.0.1:35450 Closing
+[Thu Apr  2 15:44:44 2026] 127.0.0.1:35466 Accepted
+[Thu Apr  2 15:44:44 2026] 127.0.0.1:35480 Accepted
+[Thu Apr  2 15:44:44 2026] 127.0.0.1:35466 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 15:44:44 2026] 127.0.0.1:35480 [200]: GET /build/app.js
+[Thu Apr  2 15:44:44 2026] 127.0.0.1:35480 Closing
+[Thu Apr  2 15:44:44 2026] 127.0.0.1:35466 Closing
+[Thu Apr  2 15:48:28 2026] 127.0.0.1:48608 Accepted
+[Thu Apr  2 15:48:28 2026] 127.0.0.1:48608 [200]: GET /dnssec-checker?domain=cloudflare.com
+[Thu Apr  2 15:48:28 2026] 127.0.0.1:48608 Closing
+[Thu Apr  2 15:48:28 2026] 127.0.0.1:48620 Accepted
+[Thu Apr  2 15:48:28 2026] 127.0.0.1:48634 Accepted
+[Thu Apr  2 15:48:28 2026] 127.0.0.1:48634 [200]: GET /build/runtime.js
+[Thu Apr  2 15:48:28 2026] 127.0.0.1:48620 [200]: GET /build/app.css
+[Thu Apr  2 15:48:28 2026] 127.0.0.1:48634 Closing
+[Thu Apr  2 15:48:28 2026] 127.0.0.1:48620 Closing
+[Thu Apr  2 15:48:28 2026] 127.0.0.1:48644 Accepted
+[Thu Apr  2 15:48:28 2026] 127.0.0.1:48644 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 15:48:28 2026] 127.0.0.1:48644 Closing
+[Thu Apr  2 15:48:28 2026] 127.0.0.1:48660 Accepted
+[Thu Apr  2 15:48:28 2026] 127.0.0.1:48660 [200]: GET /build/app.js
+[Thu Apr  2 15:48:28 2026] 127.0.0.1:48660 Closing
+[Thu Apr  2 15:48:31 2026] 127.0.0.1:41882 Accepted
+[Thu Apr  2 15:48:31 2026] 127.0.0.1:41888 Accepted
+[Thu Apr  2 15:48:32 2026] 127.0.0.1:41882 [200]: GET /dnssec-checker?domain=cloudflare.com
+[Thu Apr  2 15:48:32 2026] 127.0.0.1:41882 Closing
+[Thu Apr  2 15:48:32 2026] 127.0.0.1:41900 Accepted
+[Thu Apr  2 15:48:32 2026] 127.0.0.1:41888 [200]: GET /build/app.css
+[Thu Apr  2 15:48:32 2026] 127.0.0.1:41888 Closing
+[Thu Apr  2 15:48:32 2026] 127.0.0.1:41900 [200]: GET /build/runtime.js
+[Thu Apr  2 15:48:32 2026] 127.0.0.1:41900 Closing
+[Thu Apr  2 15:48:33 2026] 127.0.0.1:41914 Accepted
+[Thu Apr  2 15:48:33 2026] 127.0.0.1:41924 Accepted
+[Thu Apr  2 15:48:33 2026] 127.0.0.1:41914 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 15:48:33 2026] 127.0.0.1:41924 [200]: GET /build/app.js
+[Thu Apr  2 15:48:33 2026] 127.0.0.1:41924 Closing
+[Thu Apr  2 15:48:33 2026] 127.0.0.1:41914 Closing
+[Thu Apr  2 15:59:08 2026] 127.0.0.1:42616 Accepted
+[Thu Apr  2 15:59:08 2026] 127.0.0.1:42622 Accepted
+[Thu Apr  2 15:59:09 2026] 127.0.0.1:42616 [200]: GET /dnssec-checker?domain=cloudflare.com
+[Thu Apr  2 15:59:09 2026] 127.0.0.1:42616 Closing
+[Thu Apr  2 15:59:09 2026] 127.0.0.1:42634 Accepted
+[Thu Apr  2 15:59:09 2026] 127.0.0.1:42622 [200]: GET /build/app.css
+[Thu Apr  2 15:59:09 2026] 127.0.0.1:42622 Closing
+[Thu Apr  2 15:59:09 2026] 127.0.0.1:42634 [200]: GET /build/runtime.js
+[Thu Apr  2 15:59:09 2026] 127.0.0.1:42634 Closing
+[Thu Apr  2 15:59:09 2026] 127.0.0.1:42642 Accepted
+[Thu Apr  2 15:59:09 2026] 127.0.0.1:42646 Accepted
+[Thu Apr  2 15:59:09 2026] 127.0.0.1:42646 [200]: GET /build/app.js
+[Thu Apr  2 15:59:09 2026] 127.0.0.1:42646 Closing
+[Thu Apr  2 15:59:09 2026] 127.0.0.1:42642 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 15:59:09 2026] 127.0.0.1:42642 Closing
+[Thu Apr  2 15:59:57 2026] 127.0.0.1:55156 Accepted
+[Thu Apr  2 15:59:57 2026] 127.0.0.1:55166 Accepted
+[Thu Apr  2 15:59:58 2026] 127.0.0.1:55166 [200]: GET /dnssec-checker?domain=cloudflare.com
+[Thu Apr  2 15:59:58 2026] 127.0.0.1:55166 Closing
+[Thu Apr  2 15:59:58 2026] 127.0.0.1:55178 Accepted
+[Thu Apr  2 15:59:58 2026] 127.0.0.1:55156 [200]: GET /build/app.css
+[Thu Apr  2 15:59:58 2026] 127.0.0.1:55156 Closing
+[Thu Apr  2 15:59:58 2026] 127.0.0.1:55178 [200]: GET /build/runtime.js
+[Thu Apr  2 15:59:58 2026] 127.0.0.1:55178 Closing
+[Thu Apr  2 15:59:59 2026] 127.0.0.1:55188 Accepted
+[Thu Apr  2 15:59:59 2026] 127.0.0.1:55192 Accepted
+[Thu Apr  2 15:59:59 2026] 127.0.0.1:55188 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 15:59:59 2026] 127.0.0.1:55192 [200]: GET /build/app.js
+[Thu Apr  2 15:59:59 2026] 127.0.0.1:55192 Closing
+[Thu Apr  2 15:59:59 2026] 127.0.0.1:55188 Closing
+[Thu Apr  2 16:06:52 2026] 127.0.0.1:33970 Accepted
+[Thu Apr  2 16:06:52 2026] 127.0.0.1:33972 Accepted
+[Thu Apr  2 16:06:53 2026] 127.0.0.1:33970 [200]: GET /dnssec-checker?domain=cloudflare.com
+[Thu Apr  2 16:06:53 2026] 127.0.0.1:33970 Closing
+[Thu Apr  2 16:06:53 2026] 127.0.0.1:33984 Accepted
+[Thu Apr  2 16:06:53 2026] 127.0.0.1:33972 [200]: GET /build/app.css
+[Thu Apr  2 16:06:53 2026] 127.0.0.1:33972 Closing
+[Thu Apr  2 16:06:53 2026] 127.0.0.1:33984 [200]: GET /build/runtime.js
+[Thu Apr  2 16:06:53 2026] 127.0.0.1:33984 Closing
+[Thu Apr  2 16:06:54 2026] 127.0.0.1:39952 Accepted
+[Thu Apr  2 16:06:54 2026] 127.0.0.1:39968 Accepted
+[Thu Apr  2 16:06:54 2026] 127.0.0.1:39952 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 16:06:54 2026] 127.0.0.1:39968 [200]: GET /build/app.js
+[Thu Apr  2 16:06:54 2026] 127.0.0.1:39968 Closing
+[Thu Apr  2 16:06:54 2026] 127.0.0.1:39952 Closing
+[Thu Apr  2 16:08:37 2026] 127.0.0.1:39722 Accepted
+[Thu Apr  2 16:08:37 2026] 127.0.0.1:39736 Accepted
+[Thu Apr  2 16:08:38 2026] 127.0.0.1:39736 [200]: GET /dnssec-checker?domain=cloud86.io
+[Thu Apr  2 16:08:38 2026] 127.0.0.1:39736 Closing
+[Thu Apr  2 16:08:38 2026] 127.0.0.1:59506 Accepted
+[Thu Apr  2 16:08:38 2026] 127.0.0.1:39722 [200]: GET /build/app.css
+[Thu Apr  2 16:08:38 2026] 127.0.0.1:39722 Closing
+[Thu Apr  2 16:08:38 2026] 127.0.0.1:59506 [200]: GET /build/runtime.js
+[Thu Apr  2 16:08:38 2026] 127.0.0.1:59506 Closing
+[Thu Apr  2 16:08:38 2026] 127.0.0.1:59512 Accepted
+[Thu Apr  2 16:08:38 2026] 127.0.0.1:59514 Accepted
+[Thu Apr  2 16:08:38 2026] 127.0.0.1:59512 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 16:08:38 2026] 127.0.0.1:59514 [200]: GET /build/app.js
+[Thu Apr  2 16:08:38 2026] 127.0.0.1:59514 Closing
+[Thu Apr  2 16:08:38 2026] 127.0.0.1:59512 Closing
+[Thu Apr  2 16:08:43 2026] 127.0.0.1:59526 Accepted
+[Thu Apr  2 16:08:43 2026] 127.0.0.1:59528 Accepted
+[Thu Apr  2 16:08:44 2026] 127.0.0.1:59526 [200]: GET /dnssec-checker?domain=cloud86.io
+[Thu Apr  2 16:08:44 2026] 127.0.0.1:59526 Closing
+[Thu Apr  2 16:08:44 2026] 127.0.0.1:59540 Accepted
+[Thu Apr  2 16:08:44 2026] 127.0.0.1:59528 [200]: GET /build/app.css
+[Thu Apr  2 16:08:44 2026] 127.0.0.1:59528 Closing
+[Thu Apr  2 16:08:44 2026] 127.0.0.1:59540 [200]: GET /build/runtime.js
+[Thu Apr  2 16:08:44 2026] 127.0.0.1:59540 Closing
+[Thu Apr  2 16:08:44 2026] 127.0.0.1:59556 Accepted
+[Thu Apr  2 16:08:44 2026] 127.0.0.1:59570 Accepted
+[Thu Apr  2 16:08:44 2026] 127.0.0.1:59556 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 16:08:44 2026] 127.0.0.1:59570 [200]: GET /build/app.js
+[Thu Apr  2 16:08:44 2026] 127.0.0.1:59570 Closing
+[Thu Apr  2 16:08:44 2026] 127.0.0.1:59556 Closing
+[Thu Apr  2 16:09:08 2026] 127.0.0.1:56778 Accepted
+[Thu Apr  2 16:09:08 2026] 127.0.0.1:56782 Accepted
+[Thu Apr  2 16:09:22 2026] 127.0.0.1:56778 [200]: GET /dnssec-checker?domain=voornu.nu
+[Thu Apr  2 16:09:22 2026] 127.0.0.1:56778 Closing
+[Thu Apr  2 16:09:22 2026] 127.0.0.1:56782 [200]: GET /build/app.css
+[Thu Apr  2 16:09:22 2026] 127.0.0.1:56782 Closing
+[Thu Apr  2 16:09:23 2026] 127.0.0.1:60084 Accepted
+[Thu Apr  2 16:09:23 2026] 127.0.0.1:60096 Accepted
+[Thu Apr  2 16:09:23 2026] 127.0.0.1:60084 [200]: GET /build/runtime.js
+[Thu Apr  2 16:09:23 2026] 127.0.0.1:60096 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 16:09:23 2026] 127.0.0.1:60084 Closing
+[Thu Apr  2 16:09:23 2026] 127.0.0.1:60100 Accepted
+[Thu Apr  2 16:09:23 2026] 127.0.0.1:60100 [200]: GET /build/app.js
+[Thu Apr  2 16:09:23 2026] 127.0.0.1:60096 Closing
+[Thu Apr  2 16:09:23 2026] 127.0.0.1:60100 Closing
+[Thu Apr  2 16:09:29 2026] 127.0.0.1:46822 Accepted
+[Thu Apr  2 16:09:30 2026] 127.0.0.1:46822 [200]: GET /dnssec-checker?domain=cloud86.io
+[Thu Apr  2 16:09:30 2026] 127.0.0.1:46822 Closing
+[Thu Apr  2 16:09:30 2026] 127.0.0.1:46832 Accepted
+[Thu Apr  2 16:09:30 2026] 127.0.0.1:46836 Accepted
+[Thu Apr  2 16:09:30 2026] 127.0.0.1:46832 [200]: GET /build/app.css
+[Thu Apr  2 16:09:30 2026] 127.0.0.1:46832 Closing
+[Thu Apr  2 16:09:30 2026] 127.0.0.1:46836 [200]: GET /build/runtime.js
+[Thu Apr  2 16:09:30 2026] 127.0.0.1:46836 Closing
+[Thu Apr  2 16:09:30 2026] 127.0.0.1:46850 Accepted
+[Thu Apr  2 16:09:30 2026] 127.0.0.1:46862 Accepted
+[Thu Apr  2 16:09:30 2026] 127.0.0.1:46862 [200]: GET /build/app.js
+[Thu Apr  2 16:09:30 2026] 127.0.0.1:46850 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 16:09:30 2026] 127.0.0.1:46862 Closing
+[Thu Apr  2 16:09:30 2026] 127.0.0.1:46850 Closing
+[Thu Apr  2 16:15:23 2026] 127.0.0.1:58060 Accepted
+[Thu Apr  2 16:15:23 2026] 127.0.0.1:58064 Accepted
+[Thu Apr  2 16:15:23 2026] 127.0.0.1:58060 [200]: GET /dnssec-checker?domain=voornu.nu
+[Thu Apr  2 16:15:23 2026] 127.0.0.1:58060 Closing
+[Thu Apr  2 16:15:23 2026] 127.0.0.1:58064 [200]: GET /build/app.css
+[Thu Apr  2 16:15:23 2026] 127.0.0.1:58064 Closing
+[Thu Apr  2 16:15:23 2026] 127.0.0.1:58080 Accepted
+[Thu Apr  2 16:15:23 2026] 127.0.0.1:58080 [200]: GET /build/runtime.js
+[Thu Apr  2 16:15:23 2026] 127.0.0.1:58080 Closing
+[Thu Apr  2 16:15:23 2026] 127.0.0.1:58094 Accepted
+[Thu Apr  2 16:15:23 2026] 127.0.0.1:58104 Accepted
+[Thu Apr  2 16:15:23 2026] 127.0.0.1:58094 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 16:15:23 2026] 127.0.0.1:58104 [200]: GET /build/app.js
+[Thu Apr  2 16:15:23 2026] 127.0.0.1:58104 Closing
+[Thu Apr  2 16:15:23 2026] 127.0.0.1:58094 Closing
+[Thu Apr  2 16:15:25 2026] 127.0.0.1:58118 Accepted
+[Thu Apr  2 16:15:25 2026] 127.0.0.1:58120 Accepted
+[Thu Apr  2 16:15:30 2026] 127.0.0.1:58118 [500]: GET /dnssec-checker?domain=cloud86
+[Thu Apr  2 16:15:30 2026] 127.0.0.1:58118 Closing
+[Thu Apr  2 16:15:30 2026] 127.0.0.1:32978 Accepted
+[Thu Apr  2 16:15:38 2026] 127.0.0.1:58120 [200]: GET /dnssec-checker?domain=voornu.nu
+[Thu Apr  2 16:15:38 2026] 127.0.0.1:58120 Closing
+[Thu Apr  2 16:15:39 2026] 127.0.0.1:32978 [200]: GET /build/app.css
+[Thu Apr  2 16:15:39 2026] 127.0.0.1:32978 Closing
+[Thu Apr  2 16:15:39 2026] 127.0.0.1:46630 Accepted
+[Thu Apr  2 16:15:39 2026] 127.0.0.1:46646 Accepted
+[Thu Apr  2 16:15:39 2026] 127.0.0.1:46630 [200]: GET /build/runtime.js
+[Thu Apr  2 16:15:39 2026] 127.0.0.1:46646 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 16:15:39 2026] 127.0.0.1:46630 Closing
+[Thu Apr  2 16:15:39 2026] 127.0.0.1:46658 Accepted
+[Thu Apr  2 16:15:39 2026] 127.0.0.1:46646 Closing
+[Thu Apr  2 16:15:39 2026] 127.0.0.1:46658 [200]: GET /build/app.js
+[Thu Apr  2 16:15:39 2026] 127.0.0.1:46658 Closing
+[Thu Apr  2 16:24:22 2026] 127.0.0.1:56544 Accepted
+[Thu Apr  2 16:24:22 2026] 127.0.0.1:56556 Accepted
+[Thu Apr  2 16:24:24 2026] 127.0.0.1:56556 [200]: GET /dnssec-checker?domain=sdasd.com
+[Thu Apr  2 16:24:24 2026] 127.0.0.1:56556 Closing
+[Thu Apr  2 16:24:24 2026] 127.0.0.1:56568 Accepted
+[Thu Apr  2 16:24:24 2026] 127.0.0.1:56544 [200]: GET /build/app.css
+[Thu Apr  2 16:24:24 2026] 127.0.0.1:56544 Closing
+[Thu Apr  2 16:24:24 2026] 127.0.0.1:56568 [200]: GET /build/runtime.js
+[Thu Apr  2 16:24:24 2026] 127.0.0.1:56568 Closing
+[Thu Apr  2 16:24:24 2026] 127.0.0.1:56582 Accepted
+[Thu Apr  2 16:24:24 2026] 127.0.0.1:56586 Accepted
+[Thu Apr  2 16:24:24 2026] 127.0.0.1:56586 [200]: GET /build/app.js
+[Thu Apr  2 16:24:24 2026] 127.0.0.1:56582 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 16:24:24 2026] 127.0.0.1:56586 Closing
+[Thu Apr  2 16:24:24 2026] 127.0.0.1:56582 Closing
+[Thu Apr  2 16:24:33 2026] 127.0.0.1:53454 Accepted
+[Thu Apr  2 16:24:33 2026] 127.0.0.1:53470 Accepted
+[Thu Apr  2 16:24:34 2026] 127.0.0.1:53454 [200]: GET /dnssec-checker?domain=cloud86.io
+[Thu Apr  2 16:24:34 2026] 127.0.0.1:53454 Closing
+[Thu Apr  2 16:24:34 2026] 127.0.0.1:53474 Accepted
+[Thu Apr  2 16:24:34 2026] 127.0.0.1:53470 [200]: GET /build/app.css
+[Thu Apr  2 16:24:34 2026] 127.0.0.1:53470 Closing
+[Thu Apr  2 16:24:34 2026] 127.0.0.1:53474 [200]: GET /build/runtime.js
+[Thu Apr  2 16:24:34 2026] 127.0.0.1:53474 Closing
+[Thu Apr  2 16:24:34 2026] 127.0.0.1:53490 Accepted
+[Thu Apr  2 16:24:34 2026] 127.0.0.1:53504 Accepted
+[Thu Apr  2 16:24:34 2026] 127.0.0.1:53490 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 16:24:34 2026] 127.0.0.1:53504 [200]: GET /build/app.js
+[Thu Apr  2 16:24:34 2026] 127.0.0.1:53504 Closing
+[Thu Apr  2 16:24:34 2026] 127.0.0.1:53490 Closing
+[Thu Apr  2 16:28:41 2026] 127.0.0.1:35426 Accepted
+[Thu Apr  2 16:28:41 2026] 127.0.0.1:35432 Accepted
+[Thu Apr  2 16:28:44 2026] 127.0.0.1:35432 [200]: GET /dnssec-checker?domain=cloud86.io
+[Thu Apr  2 16:28:44 2026] 127.0.0.1:35432 Closing
+[Thu Apr  2 16:28:44 2026] 127.0.0.1:35426 [200]: GET /build/app.css
+[Thu Apr  2 16:28:44 2026] 127.0.0.1:35426 Closing
+[Thu Apr  2 16:28:45 2026] 127.0.0.1:35444 Accepted
+[Thu Apr  2 16:28:45 2026] 127.0.0.1:35452 Accepted
+[Thu Apr  2 16:28:45 2026] 127.0.0.1:35444 [200]: GET /build/runtime.js
+[Thu Apr  2 16:28:45 2026] 127.0.0.1:35452 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Thu Apr  2 16:28:45 2026] 127.0.0.1:35444 Closing
+[Thu Apr  2 16:28:45 2026] 127.0.0.1:35456 Accepted
+[Thu Apr  2 16:28:45 2026] 127.0.0.1:35456 [200]: GET /build/app.js
+[Thu Apr  2 16:28:45 2026] 127.0.0.1:35452 Closing
+[Thu Apr  2 16:28:45 2026] 127.0.0.1:35456 Closing
+[Tue Apr  7 08:17:22 2026] 127.0.0.1:44866 Accepted
+[Tue Apr  7 08:17:22 2026] 127.0.0.1:44862 Accepted
+[Tue Apr  7 08:17:23 2026] 127.0.0.1:44862 [500]: GET /home
+[Tue Apr  7 08:17:23 2026] 127.0.0.1:44862 Closing
+[Tue Apr  7 08:17:23 2026] 127.0.0.1:44878 Accepted
+[Tue Apr  7 08:18:35 2026] 127.0.0.1:44866 Closed without sending a request; it was probably just an unused speculative preconnection
+[Tue Apr  7 08:18:35 2026] 127.0.0.1:44866 Closing
+[Tue Apr  7 08:18:35 2026] 127.0.0.1:44878 Closed without sending a request; it was probably just an unused speculative preconnection
+[Tue Apr  7 08:18:35 2026] 127.0.0.1:44878 Closing
+[Tue Apr  7 08:20:55 2026] 127.0.0.1:49660 Accepted
+[Tue Apr  7 08:20:55 2026] 127.0.0.1:49666 Accepted
+[Tue Apr  7 08:20:56 2026] 127.0.0.1:49660 [200]: GET /home
+[Tue Apr  7 08:20:56 2026] 127.0.0.1:49660 Closing
+[Tue Apr  7 08:20:56 2026] 127.0.0.1:49670 Accepted
+[Tue Apr  7 08:20:56 2026] 127.0.0.1:49666 [200]: GET /build/app.css
+[Tue Apr  7 08:20:56 2026] 127.0.0.1:49666 Closing
+[Tue Apr  7 08:20:56 2026] 127.0.0.1:49670 [200]: GET /build/runtime.js
+[Tue Apr  7 08:20:56 2026] 127.0.0.1:49670 Closing
+[Tue Apr  7 08:20:56 2026] 127.0.0.1:49682 Accepted
+[Tue Apr  7 08:20:56 2026] 127.0.0.1:49682 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Tue Apr  7 08:20:56 2026] 127.0.0.1:49694 Accepted
+[Tue Apr  7 08:20:56 2026] 127.0.0.1:49682 Closing
+[Tue Apr  7 08:20:56 2026] 127.0.0.1:49694 [200]: GET /build/app.js
+[Tue Apr  7 08:20:56 2026] 127.0.0.1:49694 Closing
+[Tue Apr  7 08:20:56 2026] 127.0.0.1:49708 Accepted
+[Tue Apr  7 08:20:56 2026] 127.0.0.1:49708 [200]: GET /build/runtime.js
+[Tue Apr  7 08:20:56 2026] 127.0.0.1:49708 Closing
+[Tue Apr  7 08:20:56 2026] 127.0.0.1:49718 Accepted
+[Tue Apr  7 08:20:56 2026] 127.0.0.1:49718 [200]: GET /build/app.js
+[Tue Apr  7 08:20:56 2026] 127.0.0.1:49718 Closing
+[Tue Apr  7 08:20:56 2026] 127.0.0.1:49726 Accepted
+[Tue Apr  7 08:20:56 2026] 127.0.0.1:49726 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Tue Apr  7 08:20:56 2026] 127.0.0.1:49726 Closing
+[Tue Apr  7 08:20:56 2026] 127.0.0.1:49738 Accepted
+[Tue Apr  7 08:20:58 2026] 127.0.0.1:49748 Accepted
+[Tue Apr  7 08:20:58 2026] 127.0.0.1:49748 [200]: GET /shop
+[Tue Apr  7 08:20:58 2026] 127.0.0.1:49748 Closing
+[Tue Apr  7 08:20:58 2026] 127.0.0.1:60570 Accepted
+[Tue Apr  7 08:20:58 2026] 127.0.0.1:60570 [200]: GET /build/app.css
+[Tue Apr  7 08:20:58 2026] 127.0.0.1:60570 Closing
+[Tue Apr  7 08:20:58 2026] 127.0.0.1:60582 Accepted
+[Tue Apr  7 08:20:58 2026] 127.0.0.1:60582 [200]: GET /build/runtime.js
+[Tue Apr  7 08:20:58 2026] 127.0.0.1:60582 Closing
+[Tue Apr  7 08:20:58 2026] 127.0.0.1:60584 Accepted
+[Tue Apr  7 08:20:58 2026] 127.0.0.1:60600 Accepted
+[Tue Apr  7 08:20:58 2026] 127.0.0.1:60584 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Tue Apr  7 08:20:58 2026] 127.0.0.1:60600 [200]: GET /build/app.js
+[Tue Apr  7 08:20:58 2026] 127.0.0.1:60614 Accepted
+[Tue Apr  7 08:20:58 2026] 127.0.0.1:60600 Closing
+[Tue Apr  7 08:20:58 2026] 127.0.0.1:60584 Closing
+[Tue Apr  7 08:20:58 2026] 127.0.0.1:60614 [200]: GET /dnssec-checker
+[Tue Apr  7 08:20:58 2026] 127.0.0.1:60614 Closing
+[Tue Apr  7 08:20:59 2026] 127.0.0.1:60618 Accepted
+[Tue Apr  7 08:20:59 2026] 127.0.0.1:60618 [200]: GET /build/app.css
+[Tue Apr  7 08:20:59 2026] 127.0.0.1:60618 Closing
+[Tue Apr  7 08:20:59 2026] 127.0.0.1:60630 Accepted
+[Tue Apr  7 08:20:59 2026] 127.0.0.1:60644 Accepted
+[Tue Apr  7 08:20:59 2026] 127.0.0.1:60646 Accepted
+[Tue Apr  7 08:20:59 2026] 127.0.0.1:60644 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Tue Apr  7 08:20:59 2026] 127.0.0.1:60630 [200]: GET /build/runtime.js
+[Tue Apr  7 08:20:59 2026] 127.0.0.1:60646 [200]: GET /build/app.js
+[Tue Apr  7 08:20:59 2026] 127.0.0.1:60630 Closing
+[Tue Apr  7 08:20:59 2026] 127.0.0.1:60646 Closing
+[Tue Apr  7 08:20:59 2026] 127.0.0.1:60644 Closing
+[Tue Apr  7 08:21:05 2026] 127.0.0.1:60654 Accepted
+[Tue Apr  7 08:21:05 2026] 127.0.0.1:60666 Accepted
+[Tue Apr  7 08:21:06 2026] 127.0.0.1:60666 [200]: GET /dnssec-checker?domain=cloud86.io
+[Tue Apr  7 08:21:06 2026] 127.0.0.1:60666 Closing
+[Tue Apr  7 08:21:06 2026] 127.0.0.1:60668 Accepted
+[Tue Apr  7 08:21:06 2026] 127.0.0.1:60654 [200]: GET /build/app.css
+[Tue Apr  7 08:21:06 2026] 127.0.0.1:60654 Closing
+[Tue Apr  7 08:21:06 2026] 127.0.0.1:60668 [200]: GET /build/runtime.js
+[Tue Apr  7 08:21:06 2026] 127.0.0.1:60668 Closing
+[Tue Apr  7 08:21:07 2026] 127.0.0.1:60676 Accepted
+[Tue Apr  7 08:21:07 2026] 127.0.0.1:60688 Accepted
+[Tue Apr  7 08:21:07 2026] 127.0.0.1:60676 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Tue Apr  7 08:21:07 2026] 127.0.0.1:60688 [200]: GET /build/app.js
+[Tue Apr  7 08:21:07 2026] 127.0.0.1:60688 Closing
+[Tue Apr  7 08:21:07 2026] 127.0.0.1:60676 Closing
+[Tue Apr  7 08:21:30 2026] 127.0.0.1:35288 Accepted
+[Tue Apr  7 08:21:30 2026] 127.0.0.1:35288 [200]: GET /dnssec-checker?domain=voorme.nu
+[Tue Apr  7 08:21:30 2026] 127.0.0.1:35288 Closing
+[Tue Apr  7 08:21:30 2026] 127.0.0.1:35304 Accepted
+[Tue Apr  7 08:21:30 2026] 127.0.0.1:35314 Accepted
+[Tue Apr  7 08:21:30 2026] 127.0.0.1:35304 [200]: GET /build/app.css
+[Tue Apr  7 08:21:30 2026] 127.0.0.1:35304 Closing
+[Tue Apr  7 08:21:30 2026] 127.0.0.1:35314 [200]: GET /build/runtime.js
+[Tue Apr  7 08:21:30 2026] 127.0.0.1:35314 Closing
+[Tue Apr  7 08:21:31 2026] 127.0.0.1:35316 Accepted
+[Tue Apr  7 08:21:31 2026] 127.0.0.1:35318 Accepted
+[Tue Apr  7 08:21:31 2026] 127.0.0.1:35316 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Tue Apr  7 08:21:31 2026] 127.0.0.1:35318 [200]: GET /build/app.js
+[Tue Apr  7 08:21:31 2026] 127.0.0.1:35318 Closing
+[Tue Apr  7 08:21:31 2026] 127.0.0.1:35316 Closing
+[Tue Apr  7 08:21:38 2026] 127.0.0.1:35320 Accepted
+[Tue Apr  7 08:21:38 2026] 127.0.0.1:35320 [200]: GET /dnssec-checker?domain=voorme.nu
+[Tue Apr  7 08:21:38 2026] 127.0.0.1:35320 Closing
+[Tue Apr  7 08:21:38 2026] 127.0.0.1:35334 Accepted
+[Tue Apr  7 08:21:38 2026] 127.0.0.1:35334 [200]: GET /build/app.css
+[Tue Apr  7 08:21:38 2026] 127.0.0.1:35334 Closing
+[Tue Apr  7 08:21:38 2026] 127.0.0.1:35340 Accepted
+[Tue Apr  7 08:21:38 2026] 127.0.0.1:35340 [200]: GET /build/runtime.js
+[Tue Apr  7 08:21:38 2026] 127.0.0.1:35340 Closing
+[Tue Apr  7 08:21:38 2026] 127.0.0.1:35352 Accepted
+[Tue Apr  7 08:21:38 2026] 127.0.0.1:35354 Accepted
+[Tue Apr  7 08:21:38 2026] 127.0.0.1:35352 [200]: GET /build/app.js
+[Tue Apr  7 08:21:38 2026] 127.0.0.1:35354 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Tue Apr  7 08:21:38 2026] 127.0.0.1:35352 Closing
+[Tue Apr  7 08:21:38 2026] 127.0.0.1:35354 Closing
+[Tue Apr  7 08:21:52 2026] 127.0.0.1:54734 Accepted
+[Tue Apr  7 08:21:52 2026] 127.0.0.1:54750 Accepted
+[Tue Apr  7 08:21:52 2026] 127.0.0.1:54734 [200]: GET /dnssec-checker?domain=voorasdme.nu
+[Tue Apr  7 08:21:52 2026] 127.0.0.1:54734 Closing
+[Tue Apr  7 08:21:52 2026] 127.0.0.1:54750 [200]: GET /build/app.css
+[Tue Apr  7 08:21:52 2026] 127.0.0.1:54750 Closing
+[Tue Apr  7 08:21:52 2026] 127.0.0.1:54758 Accepted
+[Tue Apr  7 08:21:52 2026] 127.0.0.1:54758 [200]: GET /build/runtime.js
+[Tue Apr  7 08:21:52 2026] 127.0.0.1:54758 Closing
+[Tue Apr  7 08:21:52 2026] 127.0.0.1:54774 Accepted
+[Tue Apr  7 08:21:52 2026] 127.0.0.1:54780 Accepted
+[Tue Apr  7 08:21:52 2026] 127.0.0.1:54774 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Tue Apr  7 08:21:52 2026] 127.0.0.1:54780 [200]: GET /build/app.js
+[Tue Apr  7 08:21:52 2026] 127.0.0.1:54780 Closing
+[Tue Apr  7 08:21:52 2026] 127.0.0.1:54774 Closing
+[Tue Apr  7 08:22:56 2026] 127.0.0.1:49738 Closed without sending a request; it was probably just an unused speculative preconnection
+[Tue Apr  7 08:22:56 2026] 127.0.0.1:49738 Closing
+[Tue Apr  7 08:36:05 2026] 127.0.0.1:39286 Accepted
+[Tue Apr  7 08:36:05 2026] 127.0.0.1:39302 Accepted
+[Tue Apr  7 08:36:05 2026] 127.0.0.1:39286 [200]: GET /dnssec-checker?domain=sadsa.nl
+[Tue Apr  7 08:36:05 2026] 127.0.0.1:39286 Closing
+[Tue Apr  7 08:36:05 2026] 127.0.0.1:39310 Accepted
+[Tue Apr  7 08:36:05 2026] 127.0.0.1:39302 [200]: GET /build/app.css
+[Tue Apr  7 08:36:05 2026] 127.0.0.1:39302 Closing
+[Tue Apr  7 08:36:05 2026] 127.0.0.1:39310 [200]: GET /build/runtime.js
+[Tue Apr  7 08:36:05 2026] 127.0.0.1:39310 Closing
+[Tue Apr  7 08:36:06 2026] 127.0.0.1:39320 Accepted
+[Tue Apr  7 08:36:06 2026] 127.0.0.1:39330 Accepted
+[Tue Apr  7 08:36:06 2026] 127.0.0.1:39320 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Tue Apr  7 08:36:06 2026] 127.0.0.1:39330 [200]: GET /build/app.js
+[Tue Apr  7 08:36:06 2026] 127.0.0.1:39330 Closing
+[Tue Apr  7 08:36:06 2026] 127.0.0.1:39320 Closing
+[Tue Apr  7 08:36:07 2026] 127.0.0.1:47482 Accepted
+[Tue Apr  7 08:36:08 2026] 127.0.0.1:47482 [200]: GET /dnssec-checker?domain=sadsa.nl
+[Tue Apr  7 08:36:08 2026] 127.0.0.1:47482 Closing
+[Tue Apr  7 08:36:08 2026] 127.0.0.1:47498 Accepted
+[Tue Apr  7 08:36:08 2026] 127.0.0.1:47498 [200]: GET /build/app.css
+[Tue Apr  7 08:36:08 2026] 127.0.0.1:47498 Closing
+[Tue Apr  7 08:36:08 2026] 127.0.0.1:47500 Accepted
+[Tue Apr  7 08:36:08 2026] 127.0.0.1:47500 [200]: GET /build/runtime.js
+[Tue Apr  7 08:36:08 2026] 127.0.0.1:47500 Closing
+[Tue Apr  7 08:36:08 2026] 127.0.0.1:47512 Accepted
+[Tue Apr  7 08:36:08 2026] 127.0.0.1:47520 Accepted
+[Tue Apr  7 08:36:08 2026] 127.0.0.1:47512 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Tue Apr  7 08:36:08 2026] 127.0.0.1:47520 [200]: GET /build/app.js
+[Tue Apr  7 08:36:08 2026] 127.0.0.1:47520 Closing
+[Tue Apr  7 08:36:08 2026] 127.0.0.1:47512 Closing
+[Tue Apr  7 08:36:15 2026] 127.0.0.1:47530 Accepted
+[Tue Apr  7 08:36:15 2026] 127.0.0.1:47530 [200]: GET /dnssec-checker?domain=bol.com
+[Tue Apr  7 08:36:15 2026] 127.0.0.1:47530 Closing
+[Tue Apr  7 08:36:15 2026] 127.0.0.1:47538 Accepted
+[Tue Apr  7 08:36:15 2026] 127.0.0.1:47542 Accepted
+[Tue Apr  7 08:36:15 2026] 127.0.0.1:47538 [200]: GET /build/app.css
+[Tue Apr  7 08:36:16 2026] 127.0.0.1:47538 Closing
+[Tue Apr  7 08:36:16 2026] 127.0.0.1:47542 [200]: GET /build/runtime.js
+[Tue Apr  7 08:36:16 2026] 127.0.0.1:47542 Closing
+[Tue Apr  7 08:36:16 2026] 127.0.0.1:47550 Accepted
+[Tue Apr  7 08:36:16 2026] 127.0.0.1:47560 Accepted
+[Tue Apr  7 08:36:16 2026] 127.0.0.1:47550 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Tue Apr  7 08:36:16 2026] 127.0.0.1:47560 [200]: GET /build/app.js
+[Tue Apr  7 08:36:16 2026] 127.0.0.1:47560 Closing
+[Tue Apr  7 08:36:16 2026] 127.0.0.1:47550 Closing
+[Tue Apr  7 08:36:43 2026] 127.0.0.1:39998 Accepted
+[Tue Apr  7 08:36:43 2026] 127.0.0.1:39998 [200]: GET /dnssec-checker?domain=casperwebsite.nl
+[Tue Apr  7 08:36:43 2026] 127.0.0.1:39998 Closing
+[Tue Apr  7 08:36:43 2026] 127.0.0.1:40014 Accepted
+[Tue Apr  7 08:36:43 2026] 127.0.0.1:40018 Accepted
+[Tue Apr  7 08:36:43 2026] 127.0.0.1:40014 [200]: GET /build/app.css
+[Tue Apr  7 08:36:43 2026] 127.0.0.1:40014 Closing
+[Tue Apr  7 08:36:43 2026] 127.0.0.1:40018 [200]: GET /build/runtime.js
+[Tue Apr  7 08:36:43 2026] 127.0.0.1:40018 Closing
+[Tue Apr  7 08:36:44 2026] 127.0.0.1:40024 Accepted
+[Tue Apr  7 08:36:44 2026] 127.0.0.1:40024 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Tue Apr  7 08:36:44 2026] 127.0.0.1:40032 Accepted
+[Tue Apr  7 08:36:44 2026] 127.0.0.1:40032 [200]: GET /build/app.js
+[Tue Apr  7 08:36:44 2026] 127.0.0.1:40032 Closing
+[Tue Apr  7 08:36:44 2026] 127.0.0.1:40024 Closing
+[Tue Apr  7 08:45:03 2026] 127.0.0.1:48726 Accepted
+[Tue Apr  7 08:45:03 2026] 127.0.0.1:48732 Accepted
+[Tue Apr  7 08:45:04 2026] 127.0.0.1:48732 [200]: GET /dnssec-checker?domain=casperwebsite.nl
+[Tue Apr  7 08:45:04 2026] 127.0.0.1:48732 Closing
+[Tue Apr  7 08:45:04 2026] 127.0.0.1:48744 Accepted
+[Tue Apr  7 08:45:04 2026] 127.0.0.1:48726 [200]: GET /build/app.css
+[Tue Apr  7 08:45:04 2026] 127.0.0.1:48726 Closing
+[Tue Apr  7 08:45:04 2026] 127.0.0.1:48744 [200]: GET /build/runtime.js
+[Tue Apr  7 08:45:04 2026] 127.0.0.1:48744 Closing
+[Tue Apr  7 08:45:04 2026] 127.0.0.1:48756 Accepted
+[Tue Apr  7 08:45:04 2026] 127.0.0.1:48764 Accepted
+[Tue Apr  7 08:45:04 2026] 127.0.0.1:48756 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Tue Apr  7 08:45:04 2026] 127.0.0.1:48764 [200]: GET /build/app.js
+[Tue Apr  7 08:45:04 2026] 127.0.0.1:48764 Closing
+[Tue Apr  7 08:45:04 2026] 127.0.0.1:48756 Closing
+[Tue Apr  7 08:45:15 2026] 127.0.0.1:58816 Accepted
+[Tue Apr  7 08:45:15 2026] 127.0.0.1:58830 Accepted
+[Tue Apr  7 08:45:16 2026] 127.0.0.1:58816 [200]: GET /dnssec-checker?domain=bol.com
+[Tue Apr  7 08:45:16 2026] 127.0.0.1:58816 Closing
+[Tue Apr  7 08:45:16 2026] 127.0.0.1:58846 Accepted
+[Tue Apr  7 08:45:16 2026] 127.0.0.1:58830 [200]: GET /build/app.css
+[Tue Apr  7 08:45:16 2026] 127.0.0.1:58830 Closing
+[Tue Apr  7 08:45:16 2026] 127.0.0.1:58846 [200]: GET /build/runtime.js
+[Tue Apr  7 08:45:16 2026] 127.0.0.1:58846 Closing
+[Tue Apr  7 08:45:16 2026] 127.0.0.1:58852 Accepted
+[Tue Apr  7 08:45:16 2026] 127.0.0.1:58854 Accepted
+[Tue Apr  7 08:45:16 2026] 127.0.0.1:58852 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Tue Apr  7 08:45:16 2026] 127.0.0.1:58854 [200]: GET /build/app.js
+[Tue Apr  7 08:45:16 2026] 127.0.0.1:58854 Closing
+[Tue Apr  7 08:45:16 2026] 127.0.0.1:58852 Closing
+[Tue Apr  7 08:45:42 2026] 127.0.0.1:59038 Accepted
+[Tue Apr  7 08:45:42 2026] 127.0.0.1:59050 Accepted
+[Tue Apr  7 08:45:43 2026] 127.0.0.1:59038 [200]: GET /dnssec-checker?domain=casperwebsite.nl
+[Tue Apr  7 08:45:43 2026] 127.0.0.1:59038 Closing
+[Tue Apr  7 08:45:43 2026] 127.0.0.1:59054 Accepted
+[Tue Apr  7 08:45:43 2026] 127.0.0.1:59050 [200]: GET /build/app.css
+[Tue Apr  7 08:45:43 2026] 127.0.0.1:59050 Closing
+[Tue Apr  7 08:45:43 2026] 127.0.0.1:59054 [200]: GET /build/runtime.js
+[Tue Apr  7 08:45:43 2026] 127.0.0.1:59054 Closing
+[Tue Apr  7 08:45:43 2026] 127.0.0.1:59058 Accepted
+[Tue Apr  7 08:45:43 2026] 127.0.0.1:59058 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Tue Apr  7 08:45:43 2026] 127.0.0.1:59062 Accepted
+[Tue Apr  7 08:45:43 2026] 127.0.0.1:59062 [200]: GET /build/app.js
+[Tue Apr  7 08:45:43 2026] 127.0.0.1:59058 Closing
+[Tue Apr  7 08:45:43 2026] 127.0.0.1:59062 Closing
+[Tue Apr  7 08:47:03 2026] 127.0.0.1:52482 Accepted
+[Tue Apr  7 08:47:03 2026] 127.0.0.1:52486 Accepted
+[Tue Apr  7 08:47:03 2026] 127.0.0.1:52486 [200]: GET /dnssec-checker?domain=casperwebsite.nl
+[Tue Apr  7 08:47:03 2026] 127.0.0.1:52486 Closing
+[Tue Apr  7 08:47:03 2026] 127.0.0.1:52494 Accepted
+[Tue Apr  7 08:47:03 2026] 127.0.0.1:52482 [200]: GET /build/app.css
+[Tue Apr  7 08:47:04 2026] 127.0.0.1:52482 Closing
+[Tue Apr  7 08:47:04 2026] 127.0.0.1:52494 [200]: GET /build/runtime.js
+[Tue Apr  7 08:47:04 2026] 127.0.0.1:52494 Closing
+[Tue Apr  7 08:47:04 2026] 127.0.0.1:52510 Accepted
+[Tue Apr  7 08:47:04 2026] 127.0.0.1:52510 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Tue Apr  7 08:47:04 2026] 127.0.0.1:52526 Accepted
+[Tue Apr  7 08:47:04 2026] 127.0.0.1:52526 [200]: GET /build/app.js
+[Tue Apr  7 08:47:04 2026] 127.0.0.1:52510 Closing
+[Tue Apr  7 08:47:04 2026] 127.0.0.1:52526 Closing
+[Tue Apr  7 08:47:16 2026] 127.0.0.1:37366 Accepted
+[Tue Apr  7 08:47:16 2026] 127.0.0.1:37382 Accepted
+[Tue Apr  7 08:47:17 2026] 127.0.0.1:37366 [200]: GET /dnssec-checker?domain=bol.com
+[Tue Apr  7 08:47:17 2026] 127.0.0.1:37366 Closing
+[Tue Apr  7 08:47:17 2026] 127.0.0.1:37394 Accepted
+[Tue Apr  7 08:47:17 2026] 127.0.0.1:37382 [200]: GET /build/app.css
+[Tue Apr  7 08:47:17 2026] 127.0.0.1:37382 Closing
+[Tue Apr  7 08:47:17 2026] 127.0.0.1:37394 [200]: GET /build/runtime.js
+[Tue Apr  7 08:47:17 2026] 127.0.0.1:37394 Closing
+[Tue Apr  7 08:47:17 2026] 127.0.0.1:37396 Accepted
+[Tue Apr  7 08:47:17 2026] 127.0.0.1:37406 Accepted
+[Tue Apr  7 08:47:17 2026] 127.0.0.1:37396 [200]: GET /build/vendors-node_modules_bootstrap_dist_js_bootstrap_esm_js.js
+[Tue Apr  7 08:47:17 2026] 127.0.0.1:37406 [200]: GET /build/app.js
+[Tue Apr  7 08:47:17 2026] 127.0.0.1:37406 Closing
+[Tue Apr  7 08:47:17 2026] 127.0.0.1:37396 Closing
